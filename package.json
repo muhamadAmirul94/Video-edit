@@ -1,0 +1,29 @@
+{
+  "name": "video-edit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts HelloWorld out/video.mp4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muhamadAmirul94/Video-edit.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/muhamadAmirul94/Video-edit/issues"
+  },
+  "homepage": "https://github.com/muhamadAmirul94/Video-edit#readme",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.545",
+    "@remotion/cli": "^4.0.545",
+    "@remotion/renderer": "^4.0.545",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.545"
+  }
+}
