@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #3A2210; }
+    .clip { position: absolute; }
+    .card { background: #FFF4DC; border: 6px solid #3A2210; border-radius: 36px;
+            box-shadow: 0 12px 0 #3A2210; padding: 18px 34px; font-weight: 900;
+            text-align: center; line-height: 1.05; }
+    .pill { border-radius: 999px; padding: 16px 38px; font-size: 50px; }
+    .yellow { background: #FFC93C; }
+    .purple { background: #7B4DFF; color: #fff; }
+    .teal { background: #0E8FA0; color: #fff; }
+    .pink { background: #E8336F; color: #fff; }
+    .stroke { color: #fff; -webkit-text-stroke: 12px #3A2210; paint-order: stroke fill; font-weight: 900; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .row.low { left: 120px; width: 660px; }
+    .low .pill { font-size: 44px; padding: 14px 32px; }
+    .scrim { position: absolute; inset: 0; background: rgba(28,14,2,0.62); }
+
+    #qz-a { top: 1110px; }
+    #qz-b { top: 1165px; }
+
+  </style>
+  <div id="root" data-composition-id="quiz" data-width="1080" data-height="1920" data-duration="12.0">
+    <div id="qz-a" class="clip row low" data-start="0.1" data-duration="3.4" data-track-index="0" style="" ><div class="card pill yellow" id="qz-ac">Kuiz Perayaan Malaysia</div></div>
+    <div id="qz-b" class="clip row low" data-start="9.4" data-duration="2.6" data-track-index="0" style="" ><div class="card pill purple" id="qz-bc">Kumpul bintang &amp; sticker!</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#qz-ac", { y: 60, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.1);
+    tl.to("#qz-ac", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.2, ease: "power2.in" }, 3.25);
+    tl.fromTo("#qz-bc", { scale: 0.6, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.7)" }, 9.45);
+    tl.to("#qz-bc", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.2, ease: "power2.in" }, 11.75);
+    window.__timelines["quiz"] = tl;
+  </script>
+</template>

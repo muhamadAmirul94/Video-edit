@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #3A2210; }
+    .clip { position: absolute; }
+    .card { background: #FFF4DC; border: 6px solid #3A2210; border-radius: 36px;
+            box-shadow: 0 12px 0 #3A2210; padding: 18px 34px; font-weight: 900;
+            text-align: center; line-height: 1.05; }
+    .pill { border-radius: 999px; padding: 16px 38px; font-size: 50px; }
+    .yellow { background: #FFC93C; }
+    .purple { background: #7B4DFF; color: #fff; }
+    .teal { background: #0E8FA0; color: #fff; }
+    .pink { background: #E8336F; color: #fff; }
+    .stroke { color: #fff; -webkit-text-stroke: 12px #3A2210; paint-order: stroke fill; font-weight: 900; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .row.low { left: 120px; width: 660px; }
+    .low .pill { font-size: 44px; padding: 14px 32px; }
+    .scrim { position: absolute; inset: 0; background: rgba(28,14,2,0.62); }
+
+    .num { font-size: 200px; line-height: 0.9; color: #FFC93C; -webkit-text-stroke: 14px #3A2210; paint-order: stroke fill; font-weight: 900; }
+    .stat { position: absolute; left: 0; width: 1080px; top: 470px; display: flex; flex-direction: column; align-items: center; }
+    .lab { font-size: 58px; margin-top: 18px; padding: 18px 36px; }
+
+  </style>
+  <div id="root" data-composition-id="sheets" data-width="1080" data-height="1920" data-duration="3.6">
+    <div id="sh-scrim" class="clip scrim" data-start="0.1" data-duration="3.5" data-track-index="0" style="" data-layout-ignore></div>
+    <div id="sh-s" class="clip " data-start="0.3" data-duration="3.3" data-track-index="0" style="inset:0" ><div id="sh-sc" class="stat"><div class="num"><span id="sh-n">0</span>+</div><div class="card lab">lembaran kerja<br>boleh cetak</div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sh-scrim", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0.1);
+    tl.fromTo("#sh-sc", { scale: 0.6, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.7)" }, 0.3);
+    (function(){ const el = document.querySelector("#sh-n"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 1000, duration: 0.7, ease: "power2.out", onUpdate: () => { el.textContent = Math.round(o.v).toLocaleString("en-US"); } }, 0.3); })();
+    tl.to("#sh-sc", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.2, ease: "power2.in" }, 3.35);
+    window.__timelines["sheets"] = tl;
+  </script>
+</template>

@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #3A2210; }
+    .clip { position: absolute; }
+    .card { background: #FFF4DC; border: 6px solid #3A2210; border-radius: 36px;
+            box-shadow: 0 12px 0 #3A2210; padding: 18px 34px; font-weight: 900;
+            text-align: center; line-height: 1.05; }
+    .pill { border-radius: 999px; padding: 16px 38px; font-size: 50px; }
+    .yellow { background: #FFC93C; }
+    .purple { background: #7B4DFF; color: #fff; }
+    .teal { background: #0E8FA0; color: #fff; }
+    .pink { background: #E8336F; color: #fff; }
+    .stroke { color: #fff; -webkit-text-stroke: 12px #3A2210; paint-order: stroke fill; font-weight: 900; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .row.low { left: 120px; width: 660px; }
+    .low .pill { font-size: 44px; padding: 14px 32px; }
+    .scrim { position: absolute; inset: 0; background: rgba(28,14,2,0.62); }
+
+    #ct-logo { top: 300px; font-size: 132px; font-weight: 900; letter-spacing: -2px; }
+    #ct-logo .c { color: #33C6D6; -webkit-text-stroke: 14px #3A2210; paint-order: stroke fill; }
+    #ct-logo .k { color: #FF8A1F; -webkit-text-stroke: 14px #3A2210; paint-order: stroke fill; }
+    #ct-q { top: 490px; font-size: 76px; font-weight: 900; color: #3A2210; }
+    .badge { display: flex; align-items: center; gap: 18px; font-size: 44px; padding: 12px 28px 12px 14px; }
+    .badge b { display: inline-flex; width: 66px; height: 66px; border-radius: 50%; background: #FFC93C;
+               border: 5px solid #3A2210; align-items: center; justify-content: center; font-size: 46px; }
+    #ct-btn { top: 950px; }
+    #ct-btn .card { font-size: 72px; padding: 20px 48px; }
+
+  </style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920" data-duration="11.2">
+    <div id="ct-logo" class="clip row" data-start="0.15" data-duration="11.05" data-track-index="0" style="" ><div id="ct-logoc"><span class="c">Celik</span> <span class="k">Kids</span></div></div>
+    <div id="ct-q" class="clip row" data-start="2.8" data-duration="8.4" data-track-index="0" style="" ><div id="ct-qc">Dah bersedia?</div></div>
+    <div id="ct-b1" class="clip row low" data-start="4.96" data-duration="6.24" data-track-index="0" style="top:610px" ><div class="card badge" id="ct-b1c"><b>1</b><span>379 permainan</span></div></div>
+    <div id="ct-b2" class="clip row low" data-start="5.78" data-duration="5.42" data-track-index="0" style="top:722px" ><div class="card badge" id="ct-b2c"><b>2</b><span>1,000+ lembaran kerja</span></div></div>
+    <div id="ct-b3" class="clip row low" data-start="6.24" data-duration="4.96" data-track-index="0" style="top:834px" ><div class="card badge" id="ct-b3c"><b>3</b><span>Sekali bayar RM39.90</span></div></div>
+    <div id="ct-btn" class="clip row low" data-start="7.2" data-duration="4.0" data-track-index="0" style="" ><div class="card purple" id="ct-btnc">celikkids.net</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ct-logoc", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.7)" }, 0.15);
+    tl.fromTo("#ct-qc", { y: 60, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 2.8);
+    tl.fromTo("#ct-b1c", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.7)" }, 4.96);
+    tl.fromTo("#ct-b2c", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.7)" }, 5.78);
+    tl.fromTo("#ct-b3c", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.7)" }, 6.24);
+    tl.fromTo("#ct-btnc", { scale: 1.8, opacity: 0, rotation: -6 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.4, ease: "back.out(2.2)" }, 7.2);
+    window.__timelines["cta"] = tl;
+  </script>
+</template>

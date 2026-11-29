@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #3A2210; }
+    .clip { position: absolute; }
+    .card { background: #FFF4DC; border: 6px solid #3A2210; border-radius: 36px;
+            box-shadow: 0 12px 0 #3A2210; padding: 18px 34px; font-weight: 900;
+            text-align: center; line-height: 1.05; }
+    .pill { border-radius: 999px; padding: 16px 38px; font-size: 50px; }
+    .yellow { background: #FFC93C; }
+    .purple { background: #7B4DFF; color: #fff; }
+    .teal { background: #0E8FA0; color: #fff; }
+    .pink { background: #E8336F; color: #fff; }
+    .stroke { color: #fff; -webkit-text-stroke: 12px #3A2210; paint-order: stroke fill; font-weight: 900; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .row.low { left: 120px; width: 660px; }
+    .low .pill { font-size: 44px; padding: 14px 32px; }
+    .scrim { position: absolute; inset: 0; background: rgba(28,14,2,0.62); }
+
+    #tr-a { top: 330px; }
+    #tr-b { top: 300px; }
+    #tr-b .card { font-size: 76px; padding: 20px 40px; }
+    .cap { position: absolute; left: 0; width: 1080px; top: 320px; display: flex; justify-content: center; }
+    .cap div { background: #3A2210; color: #fff; border-radius: 30px; padding: 14px 30px; font-size: 60px;
+               font-weight: 900; box-shadow: 0 10px 0 rgba(0,0,0,.25); }
+
+  </style>
+  <div id="root" data-composition-id="trace" data-width="1080" data-height="1920" data-duration="9.1">
+    <div id="tr-a" class="clip row" data-start="0.1" data-duration="2.0" data-track-index="0" style="" ><div class="card pill teal" id="tr-ac">Latih jari menulis</div></div>
+    <div id="tr-b" class="clip row" data-start="2.1" data-duration="2.6" data-track-index="0" style="" ><div class="card yellow" id="tr-bc">Salah? Cuba lagi!</div></div>
+    <div id="tr-c1" class="clip cap" data-start="4.85" data-duration="1.25" data-track-index="0" style="" ><div id="tr-c1t">Cantiknya!</div></div>
+    <div id="tr-c2" class="clip cap" data-start="6.2" data-duration="1.95" data-track-index="0" style="" ><div id="tr-c2t">Kamu berjaya menyurih!</div></div>
+    <div id="tr-c3" class="clip cap" data-start="8.25" data-duration="0.85" data-track-index="0" style="" ><div id="tr-c3t">Bagus!</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#tr-ac", { y: 60, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.1);
+    tl.to("#tr-ac", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.18, ease: "power2.in" }, 1.9);
+    tl.fromTo("#tr-bc", { scale: 1.5, rotation: 6, opacity: 0 }, { scale: 1, rotation: -3, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 2.1);
+    tl.to("#tr-bc", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.18, ease: "power2.in" }, 4.5);
+    tl.fromTo("#tr-c1t", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.7)" }, 4.85);
+    tl.fromTo("#tr-c2t", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.7)" }, 6.2);
+    tl.fromTo("#tr-c3t", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.7)" }, 8.25);
+    tl.to("#tr-c1t", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.12, ease: "power2.in" }, 5.96);
+    tl.to("#tr-c2t", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.12, ease: "power2.in" }, 8.01);
+    tl.to("#tr-c3t", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.12, ease: "power2.in" }, 8.96);
+    window.__timelines["trace"] = tl;
+  </script>
+</template>

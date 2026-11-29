@@ -3,3 +3,7 @@ out/
 *.mp4
 *.webm
 *.mkv
+*.m4a
+*.mov
+.hyperframes/
+renders/

@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #3A2210; }
+    .clip { position: absolute; }
+    .card { background: #FFF4DC; border: 6px solid #3A2210; border-radius: 36px;
+            box-shadow: 0 12px 0 #3A2210; padding: 18px 34px; font-weight: 900;
+            text-align: center; line-height: 1.05; }
+    .pill { border-radius: 999px; padding: 16px 38px; font-size: 50px; }
+    .yellow { background: #FFC93C; }
+    .purple { background: #7B4DFF; color: #fff; }
+    .teal { background: #0E8FA0; color: #fff; }
+    .pink { background: #E8336F; color: #fff; }
+    .stroke { color: #fff; -webkit-text-stroke: 12px #3A2210; paint-order: stroke fill; font-weight: 900; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .row.low { left: 120px; width: 660px; }
+    .low .pill { font-size: 44px; padding: 14px 32px; }
+    .scrim { position: absolute; inset: 0; background: rgba(28,14,2,0.62); }
+
+    #wd-scrim { background: radial-gradient(ellipse at 50% 42%, rgba(28,14,2,0.8) 0%, rgba(28,14,2,0.5) 75%); }
+    .num { font-size: 250px; line-height: 0.9; color: #FFC93C; -webkit-text-stroke: 14px #3A2210; paint-order: stroke fill; font-weight: 900; text-align: center; }
+    .lab { font-size: 70px; margin-top: 18px; }
+    .stat { position: absolute; left: 0; width: 1080px; top: 420px; display: flex; flex-direction: column; align-items: center; }
+    #wd-tags { top: 900px; left: 120px; width: 660px; flex-wrap: wrap; gap: 16px; }
+    #wd-tags .pill { font-size: 44px; padding: 12px 28px; }
+
+  </style>
+  <div id="root" data-composition-id="worlds" data-width="1080" data-height="1920" data-duration="7.7">
+    <div id="wd-scrim" class="clip scrim" data-start="0.4" data-duration="7.3" data-track-index="0" style="" data-layout-ignore></div>
+    <div id="wd-s1" class="clip " data-start="0.6" data-duration="2.3" data-track-index="0" style="inset:0" ><div id="wd-s1c" class="stat"><div class="num" id="wd-n1">0</div><div class="card pill yellow lab">DUNIA</div></div></div>
+    <div id="wd-s2" class="clip " data-start="2.9" data-duration="4.8" data-track-index="0" style="inset:0" ><div id="wd-s2c" class="stat"><div class="num" id="wd-n2">0</div><div class="card pill yellow lab">PERMAINAN</div></div></div>
+    <div id="wd-tags" class="clip row" data-start="5.0" data-duration="2.7" data-track-index="0" style="" ><div class="card pill teal" id="wd-t0">BM</div><div class="card pill purple" id="wd-t1">English</div><div class="card pill pink" id="wd-t2">Jawi</div><div class="card pill teal" id="wd-t3">Nombor</div><div class="card pill purple" id="wd-t4">Sains</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#wd-scrim", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0.4);
+    tl.fromTo("#wd-s1c", { scale: 0.6, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.7)" }, 0.6);
+    (function(){ const el = document.querySelector("#wd-n1"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 30, duration: 0.5, ease: "power2.out", onUpdate: () => { el.textContent = Math.round(o.v); } }, 0.6); })();
+    tl.to("#wd-s1c", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.18, ease: "power2.in" }, 2.7);
+    tl.fromTo("#wd-s2c", { scale: 0.6, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.7)" }, 2.9);
+    (function(){ const el = document.querySelector("#wd-n2"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 379, duration: 0.8, ease: "power2.out", onUpdate: () => { el.textContent = Math.round(o.v); } }, 2.9); })();
+    tl.to("#wd-s2c", { y: -100, scale: 0.82, duration: 0.5, ease: "power3.inOut" }, 4.6);
+    tl.fromTo("#wd-t0", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.7)" }, 5.0);
+    tl.fromTo("#wd-t1", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.7)" }, 5.09);
+    tl.fromTo("#wd-t2", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.7)" }, 5.18);
+    tl.fromTo("#wd-t3", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.7)" }, 5.27);
+    tl.fromTo("#wd-t4", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.7)" }, 5.36);
+    tl.to("#wd-s2c, #wd-tags .pill", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.2, ease: "power2.in" }, 7.45);
+    window.__timelines["worlds"] = tl;
+  </script>
+</template>

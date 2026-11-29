@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #3A2210; }
+    .clip { position: absolute; }
+    .card { background: #FFF4DC; border: 6px solid #3A2210; border-radius: 36px;
+            box-shadow: 0 12px 0 #3A2210; padding: 18px 34px; font-weight: 900;
+            text-align: center; line-height: 1.05; }
+    .pill { border-radius: 999px; padding: 16px 38px; font-size: 50px; }
+    .yellow { background: #FFC93C; }
+    .purple { background: #7B4DFF; color: #fff; }
+    .teal { background: #0E8FA0; color: #fff; }
+    .pink { background: #E8336F; color: #fff; }
+    .stroke { color: #fff; -webkit-text-stroke: 12px #3A2210; paint-order: stroke fill; font-weight: 900; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .row.low { left: 120px; width: 660px; }
+    .low .pill { font-size: 44px; padding: 14px 32px; }
+    .scrim { position: absolute; inset: 0; background: rgba(28,14,2,0.62); }
+
+    #hk-l1 { top: 560px; }
+    #hk-l1 .card { font-size: 92px; padding: 26px 44px; }
+    #hk-l2 { top: 520px; }
+    #hk-l2 .pill { font-size: 58px; }
+    #hk-l3 { top: 660px; }
+    #hk-l3 .card { font-size: 132px; padding: 18px 48px; transform-origin: 50% 50%; }
+
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920" data-duration="3.0">
+    <div id="hk-scrim" class="clip scrim" data-start="0" data-duration="3.0" data-track-index="0" style="" data-layout-ignore></div>
+    <div id="hk-l1" class="clip row" data-start="0" data-duration="1.5" data-track-index="0" style="" ><div class="card yellow" id="hk-l1c">Anak asyik<br>main telefon?</div></div>
+    <div id="hk-l2" class="clip row" data-start="1.5" data-duration="1.5" data-track-index="0" style="" ><div class="card pill purple" id="hk-l2c">Jadikan masa</div></div>
+    <div id="hk-l3" class="clip row" data-start="1.5" data-duration="1.5" data-track-index="0" style="" ><div class="card yellow" id="hk-l3c">BELAJAR!</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hk-l1c", { scale: 1.04 }, { scale: 1, duration: 0.5, ease: "expo.out" }, 0);
+    tl.to("#hk-l1c", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.16, ease: "power2.in" }, 1.32);
+    tl.fromTo("#hk-l2c", { y: 60, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 1.5);
+    tl.fromTo("#hk-l3c", { scale: 1.7, rotation: -10, opacity: 0 }, { scale: 1, rotation: -4, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 1.55);
+    tl.to("#hk-l2c, #hk-l3c", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 2.82);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

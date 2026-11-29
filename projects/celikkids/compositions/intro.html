@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #3A2210; }
+    .clip { position: absolute; }
+    .card { background: #FFF4DC; border: 6px solid #3A2210; border-radius: 36px;
+            box-shadow: 0 12px 0 #3A2210; padding: 18px 34px; font-weight: 900;
+            text-align: center; line-height: 1.05; }
+    .pill { border-radius: 999px; padding: 16px 38px; font-size: 50px; }
+    .yellow { background: #FFC93C; }
+    .purple { background: #7B4DFF; color: #fff; }
+    .teal { background: #0E8FA0; color: #fff; }
+    .pink { background: #E8336F; color: #fff; }
+    .stroke { color: #fff; -webkit-text-stroke: 12px #3A2210; paint-order: stroke fill; font-weight: 900; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .row.low { left: 120px; width: 660px; }
+    .low .pill { font-size: 44px; padding: 14px 32px; }
+    .scrim { position: absolute; inset: 0; background: rgba(28,14,2,0.62); }
+
+    #in-a, #in-b { top: 1100px; }
+
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1080" data-height="1920" data-duration="5.6">
+    <div id="in-a" class="clip row low" data-start="0.1" data-duration="2.5" data-track-index="0" style="" ><div class="card pill teal" id="in-ac">Belajar sambil bermain</div></div>
+    <div id="in-b" class="clip row low" data-start="2.6" data-duration="3.0" data-track-index="0" style="" ><div class="card pill pink" id="in-bc">Untuk anak 4&ndash;6 tahun</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#in-ac", { y: 60, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.1);
+    tl.to("#in-ac", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.2, ease: "power2.in" }, 2.35);
+    tl.fromTo("#in-bc", { y: 60, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 2.65);
+    tl.to("#in-bc", { opacity: 0, filter: "blur(10px)", scale: 0.96, duration: 0.2, ease: "power2.in" }, 5.35);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>
