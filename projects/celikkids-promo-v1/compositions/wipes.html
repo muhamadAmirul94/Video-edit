@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2A1450; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .card { background: #fff; border-radius: 40px; font-weight: 900; text-align: center;
+            box-shadow: 0 14px 0 rgba(91,44,160,.22), 0 22px 50px rgba(91,44,160,.18); }
+    .purple { background: #7B3FE4; color: #fff; }
+    .yellow { background: #FFD23F; color: #2A1450; }
+    .pink { background: #E0367F; color: #fff; }
+
+    .win { left: 100px; top: 290px; width: 880px; height: 1070px; border-radius: 48px; overflow: hidden; }
+    .wipe { position: absolute; top: -100px; left: -150px; width: 1200px; height: 1270px;
+             background: linear-gradient(90deg, #7B3FE4 0%, #FF5FA2 50%, #FFD23F 100%); }
+
+  </style>
+  <div id="root" data-composition-id="wipes" data-width="1080" data-height="1920" data-duration="42.66">
+    <div id="wp-0" class="clip win" data-start="4.2" data-duration="0.4" data-track-index="0" style="" data-layout-ignore><div class="wipe" id="wp-0c"></div></div>
+    <div id="wp-1" class="clip win" data-start="6.2" data-duration="0.4" data-track-index="0" style="" data-layout-ignore><div class="wipe" id="wp-1c"></div></div>
+    <div id="wp-2" class="clip win" data-start="13.1" data-duration="0.4" data-track-index="0" style="" data-layout-ignore><div class="wipe" id="wp-2c"></div></div>
+    <div id="wp-3" class="clip win" data-start="20.6" data-duration="0.4" data-track-index="0" style="" data-layout-ignore><div class="wipe" id="wp-3c"></div></div>
+    <div id="wp-4" class="clip win" data-start="25.7" data-duration="0.4" data-track-index="0" style="" data-layout-ignore><div class="wipe" id="wp-4c"></div></div>
+    <div id="wp-5" class="clip win" data-start="28.96" data-duration="0.4" data-track-index="0" style="" data-layout-ignore><div class="wipe" id="wp-5c"></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#wp-0c", { x: -1300, skewX: -12 }, { x: 1300, skewX: -12, duration: 0.4, ease: "power2.inOut" }, 4.2);
+    tl.fromTo("#wp-1c", { x: -1300, skewX: -12 }, { x: 1300, skewX: -12, duration: 0.4, ease: "power2.inOut" }, 6.2);
+    tl.fromTo("#wp-2c", { x: -1300, skewX: -12 }, { x: 1300, skewX: -12, duration: 0.4, ease: "power2.inOut" }, 13.1);
+    tl.fromTo("#wp-3c", { x: -1300, skewX: -12 }, { x: 1300, skewX: -12, duration: 0.4, ease: "power2.inOut" }, 20.6);
+    tl.fromTo("#wp-4c", { x: -1300, skewX: -12 }, { x: 1300, skewX: -12, duration: 0.4, ease: "power2.inOut" }, 25.7);
+    tl.fromTo("#wp-5c", { x: -1300, skewX: -12 }, { x: 1300, skewX: -12, duration: 0.4, ease: "power2.inOut" }, 28.96);
+    window.__timelines["wipes"] = tl;
+  </script>
+</template>

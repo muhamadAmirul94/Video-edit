@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2A1450; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .card { background: #fff; border-radius: 40px; font-weight: 900; text-align: center;
+            box-shadow: 0 14px 0 rgba(91,44,160,.22), 0 22px 50px rgba(91,44,160,.18); }
+    .purple { background: #7B3FE4; color: #fff; }
+    .yellow { background: #FFD23F; color: #2A1450; }
+    .pink { background: #E0367F; color: #fff; }
+
+    .chips { top: 1235px; gap: 14px; }
+    .chip { font-size: 44px; padding: 10px 26px; border: 4px solid #fff; }
+    .tint { left: 100px; top: 290px; width: 880px; height: 1070px; border-radius: 48px;
+             background: linear-gradient(180deg, rgba(42,20,80,.6), rgba(123,63,228,.5)); }
+    .stat { position: absolute; left: 0; width: 1080px; top: 470px; display: flex; flex-direction: column; align-items: center; }
+    .num { font-size: 170px; line-height: .9; font-weight: 900; color: #FFD23F; -webkit-text-stroke: 12px #2A1450; paint-order: stroke fill; }
+    .lab2 { font-size: 52px; padding: 12px 34px; margin-top: 14px; }
+
+  </style>
+  <div id="root" data-composition-id="features" data-width="1080" data-height="1920" data-duration="6.56">
+    <div id="ft-chips" class="clip row chips" data-start="0.62" data-duration="3.18" data-track-index="0" style="" ><div class="pill pink chip" id="ft-c1">Lagu</div><div class="pill purple chip" id="ft-c2">Video</div><div class="pill yellow chip" id="ft-c3">Buku cerita</div></div>
+    <div id="ft-tint" class="clip tint" data-start="4.08" data-duration="2.48" data-track-index="0" style="" data-layout-ignore></div>
+    <div id="ft-stat" class="clip " data-start="4.08" data-duration="2.48" data-track-index="0" style="inset:0" ><div class="stat" id="ft-sc"><div class="num"><span id="ft-n">0</span>+</div><div class="pill yellow lab2">LEMBARAN KERJA</div><div class="pill purple lab2" id="ft-print">BOLEH DICETAK</div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ft-c1", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.8)" }, 0.62);
+    tl.fromTo("#ft-c2", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.8)" }, 1.96);
+    tl.fromTo("#ft-c3", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.8)" }, 2.64);
+    tl.to("#ft-c1, #ft-c2, #ft-c3", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 3.63);
+    tl.fromTo("#ft-tint", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 4.08);
+    tl.fromTo("#ft-sc", { scale: 0.6, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "back.out(1.8)" }, 4.08);
+    (function () { const el = document.querySelector("#ft-n"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 1000, duration: 0.7, ease: "power2.out", onUpdate: () => { el.textContent = Math.round(o.v).toLocaleString("en-US"); } }, 4.08); })();
+    tl.fromTo("#ft-print", { scale: 0.6, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.8)" }, 6);
+    tl.to("#ft-sc", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 6.36);
+    tl.to("#ft-tint", { opacity: 0, duration: 0.15 }, 6.36);
+    window.__timelines["features"] = tl;
+  </script>
+</template>

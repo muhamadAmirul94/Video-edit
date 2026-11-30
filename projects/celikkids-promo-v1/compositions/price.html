@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2A1450; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .card { background: #fff; border-radius: 40px; font-weight: 900; text-align: center;
+            box-shadow: 0 14px 0 rgba(91,44,160,.22), 0 22px 50px rgba(91,44,160,.18); }
+    .purple { background: #7B3FE4; color: #fff; }
+    .yellow { background: #FFD23F; color: #2A1450; }
+    .pink { background: #E0367F; color: #fff; }
+
+    .best { top: 300px; }
+    .best .pill { font-size: 50px; padding: 12px 36px; border: 5px solid #fff; }
+    .price { top: 400px; flex-direction: column; align-items: center; }
+    .rm { font-size: 150px; line-height: 1; font-weight: 900; color: #FFD23F; -webkit-text-stroke: 14px #2A1450; paint-order: stroke fill; }
+    .sahaja { font-size: 64px; padding: 8px 34px; margin-top: -10px; transform-origin: 50% 50%; }
+    .terms { top: 760px; flex-direction: column; align-items: center; gap: 18px; }
+    .term { font-size: 54px; padding: 16px 40px; }
+
+  </style>
+  <div id="root" data-composition-id="price" data-width="1080" data-height="1920" data-duration="7.04">
+    <div id="pr-best" class="clip row best" data-start="0.05" data-duration="6.99" data-track-index="0" style="" ><div class="pill pink" id="pr-bc">Paling best!</div></div>
+    <div id="pr-price" class="clip row price" data-start="1.22" data-duration="5.82" data-track-index="0" style="" ><div id="pr-pc" style="display:flex;flex-direction:column;align-items:center"><div class="rm">RM39.90</div><div class="pill purple sahaja" id="pr-sh">SAHAJA!</div></div></div>
+    <div id="pr-t1" class="clip row" data-start="3.54" data-duration="3.5" data-track-index="0" style="top:740px" ><div class="card term" id="pr-t1c">BAYAR SEKALI</div></div>
+    <div id="pr-t2" class="clip row" data-start="5.28" data-duration="1.76" data-track-index="0" style="top:870px" ><div class="card term" id="pr-t2c" style="font-size:40px;padding:16px 28px">TIADA LANGGANAN BULANAN</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#pr-bc", { y: 50, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.05);
+    tl.fromTo("#pr-pc", { scale: 0.4, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(2)" }, 1.22);
+    tl.fromTo("#pr-sh", { scale: 1.8, rotation: -8, opacity: 0 }, { scale: 1, rotation: -4, opacity: 1, duration: 0.3, ease: "back.out(2.4)" }, 2.1);
+    tl.fromTo("#pr-t1c", { scale: 0.6, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 3.54);
+    tl.fromTo("#pr-t2c", { scale: 0.6, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 5.28);
+    tl.to("#pr-bc, #pr-pc, #pr-t1c, #pr-t2c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.18, ease: "power2.in" }, 6.82);
+    window.__timelines["price"] = tl;
+  </script>
+</template>

@@ -1,0 +1,25 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2A1450; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .card { background: #fff; border-radius: 40px; font-weight: 900; text-align: center;
+            box-shadow: 0 14px 0 rgba(91,44,160,.22), 0 22px 50px rgba(91,44,160,.18); }
+    .purple { background: #7B3FE4; color: #fff; }
+    .yellow { background: #FFD23F; color: #2A1450; }
+    .pink { background: #E0367F; color: #fff; }
+
+    .url { font-size: 62px; padding: 14px 40px; border: 6px solid #fff; }
+
+  </style>
+  <div id="root" data-composition-id="demo" data-width="1080" data-height="1920" data-duration="2.7">
+    <div id="dm-url" class="clip row" data-start="1.5" data-duration="1.2" data-track-index="0" style="top:1190px" ><div class="pill purple url" id="dm-uc">celikkids.net</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#dm-uc", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "back.out(2.2)" }, 1.5);
+    tl.to("#dm-uc", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 2.5);
+    window.__timelines["demo"] = tl;
+  </script>
+</template>

@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2A1450; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .card { background: #fff; border-radius: 40px; font-weight: 900; text-align: center;
+            box-shadow: 0 14px 0 rgba(91,44,160,.22), 0 22px 50px rgba(91,44,160,.18); }
+    .purple { background: #7B3FE4; color: #fff; }
+    .yellow { background: #FFD23F; color: #2A1450; }
+    .pink { background: #E0367F; color: #fff; }
+
+    .tint { left: 100px; top: 290px; width: 880px; height: 1070px; border-radius: 48px;
+             background: linear-gradient(180deg, rgba(42,20,80,.62), rgba(123,63,228,.55)); }
+    .stat { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center; }
+    .num { font-size: 230px; line-height: .9; font-weight: 900; color: #FFD23F;
+            -webkit-text-stroke: 12px #2A1450; paint-order: stroke fill; }
+    .lab2 { font-size: 52px; padding: 12px 34px; margin-top: 14px; }
+
+  </style>
+  <div id="root" data-composition-id="stats" data-width="1080" data-height="1920" data-duration="6.9">
+    <div id="st-tint" class="clip tint" data-start="0.3" data-duration="6.6" data-track-index="0" style="" data-layout-ignore></div>
+    <div id="st-a" class="clip " data-start="0.66" data-duration="6.24" data-track-index="0" style="inset:0" ><div class="stat" id="st-ac" style="top:390px"><div class="num" id="st-n1">0</div><div class="pill yellow lab2">PERMAINAN PENDIDIKAN</div></div></div>
+    <div id="st-b" class="clip " data-start="3" data-duration="3.9" data-track-index="0" style="inset:0" ><div class="stat" id="st-bc" style="top:740px"><div class="num" id="st-n2">0</div><div class="pill pink lab2" style="font-size:44px">DUNIA PEMBELAJARAN</div></div></div>
+    <div id="st-c" class="clip row" data-start="5.06" data-duration="1.84" data-track-index="0" style="top:1150px" ><div class="pill purple lab2" id="st-cc" style="border:5px solid #fff;font-size:38px">SEMUA DALAM SATU PLATFORM</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#st-tint", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out" }, 0.3);
+    tl.fromTo("#st-ac", { scale: 0.6, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "back.out(1.8)" }, 0.66);
+    (function () { const el = document.querySelector("#st-n1"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 379, duration: 0.8, ease: "power2.out", onUpdate: () => { el.textContent = Math.round(o.v); } }, 0.66); })();
+    tl.fromTo("#st-bc", { scale: 0.6, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "back.out(1.8)" }, 3);
+    (function () { const el = document.querySelector("#st-n2"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 30, duration: 0.6, ease: "power2.out", onUpdate: () => { el.textContent = Math.round(o.v); } }, 3); })();
+    tl.fromTo("#st-cc", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 5.06);
+    tl.to("#st-ac, #st-bc, #st-cc", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.18, ease: "power2.in" }, 6.7);
+    tl.to("#st-tint", { opacity: 0, duration: 0.2, ease: "power2.in" }, 6.7);
+    window.__timelines["stats"] = tl;
+  </script>
+</template>

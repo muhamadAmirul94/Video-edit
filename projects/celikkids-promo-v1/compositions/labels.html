@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2A1450; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .card { background: #fff; border-radius: 40px; font-weight: 900; text-align: center;
+            box-shadow: 0 14px 0 rgba(91,44,160,.22), 0 22px 50px rgba(91,44,160,.18); }
+    .purple { background: #7B3FE4; color: #fff; }
+    .yellow { background: #FFD23F; color: #2A1450; }
+    .pink { background: #E0367F; color: #fff; }
+
+    .lab { font-size: 44px; padding: 12px 34px; border: 5px solid #fff; box-shadow: 0 8px 20px rgba(91,44,160,.3); }
+
+  </style>
+  <div id="root" data-composition-id="labels" data-width="1080" data-height="1920" data-duration="42.66">
+    <div id="lb-0" class="clip row" data-start="0" data-duration="4.4" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-0c">Lumba Huruf Celik</div></div>
+    <div id="lb-1" class="clip row" data-start="4.45" data-duration="1.95" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-1c">Cikgu Celik</div></div>
+    <div id="lb-2" class="clip row" data-start="6.45" data-duration="6.85" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-2c">30 Dunia Pembelajaran</div></div>
+    <div id="lb-3" class="clip row" data-start="13.35" data-duration="2.25" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-3c">Lumba Huruf Celik</div></div>
+    <div id="lb-4" class="clip row" data-start="15.65" data-duration="0.85" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-4c">Jom Kira</div></div>
+    <div id="lb-5" class="clip row" data-start="16.55" data-duration="0.75" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-5c">Ejaan Betul</div></div>
+    <div id="lb-6" class="clip row" data-start="17.35" data-duration="2.15" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-6c">BM · English · Sains · Jawi</div></div>
+    <div id="lb-7" class="clip row" data-start="19.55" data-duration="1.25" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-7c">Lumba Huruf Celik</div></div>
+    <div id="lb-8" class="clip row" data-start="20.85" data-duration="1.75" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-8c">Bintang & Pelekat</div></div>
+    <div id="lb-9" class="clip row" data-start="22.65" data-duration="3.25" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-9c">Lagu · Video · Buku Cerita</div></div>
+    <div id="lb-10" class="clip row" data-start="25.95" data-duration="3.21" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-10c">Perpustakaan Lembaran</div></div>
+    <div id="lb-11" class="clip row" data-start="29.21" data-duration="1.69" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-11c">Profil Anak</div></div>
+    <div id="lb-12" class="clip row" data-start="30.95" data-duration="1.97" data-track-index="0" style="top:300px" ><div class="pill purple lab" id="lb-12c">Trofi & Pencapaian</div></div>
+    <div id="lb-14" class="clip row" data-start="40.01" data-duration="2.65" data-track-index="0" style="top:300px" ><div class="pill yellow lab" id="lb-14c">Cuba Demo Percuma</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.to("#lb-0c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 4.2);
+    tl.fromTo("#lb-1c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 4.45);
+    tl.to("#lb-1c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 6.2);
+    tl.fromTo("#lb-2c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 6.45);
+    tl.to("#lb-2c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 13.1);
+    tl.fromTo("#lb-3c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 13.35);
+    tl.to("#lb-3c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 15.4);
+    tl.fromTo("#lb-4c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 15.65);
+    tl.to("#lb-4c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 16.3);
+    tl.fromTo("#lb-5c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 16.55);
+    tl.to("#lb-5c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 17.1);
+    tl.fromTo("#lb-6c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 17.35);
+    tl.to("#lb-6c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 19.3);
+    tl.fromTo("#lb-7c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 19.55);
+    tl.to("#lb-7c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 20.6);
+    tl.fromTo("#lb-8c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 20.85);
+    tl.to("#lb-8c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 22.4);
+    tl.fromTo("#lb-9c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 22.65);
+    tl.to("#lb-9c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 25.7);
+    tl.fromTo("#lb-10c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 25.95);
+    tl.to("#lb-10c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 28.96);
+    tl.fromTo("#lb-11c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 29.21);
+    tl.to("#lb-11c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 30.7);
+    tl.fromTo("#lb-12c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 30.95);
+    tl.to("#lb-12c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 32.72);
+    tl.fromTo("#lb-14c", { scale: 0.7, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.8)" }, 40.01);
+    tl.to("#lb-14c", { opacity: 0, filter: "blur(8px)", scale: 0.96, duration: 0.15, ease: "power2.in" }, 42.46);
+    window.__timelines["labels"] = tl;
+  </script>
+</template>
