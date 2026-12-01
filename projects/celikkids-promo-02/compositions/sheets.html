@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2A1450; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .purple { background: linear-gradient(135deg, #8A4DF0, #6A2FD6); color: #fff; }
+    .yellow { background: linear-gradient(135deg, #FFE066, #FFC21F); color: #2A1450; }
+    .pink { background: linear-gradient(135deg, #F0509A, #D52C78); color: #fff; }
+    .white { background: #fff; color: #2A1450; }
+    .glow { box-shadow: 0 0 0 5px rgba(255,255,255,.9), 0 10px 28px rgba(91,44,160,.35), 0 0 46px rgba(255,210,63,.45); }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(42,20,80,.72), rgba(123,63,228,.62) 55%, rgba(224,54,127,.55)); }
+    .device { position: absolute; background: #1B1230; box-shadow: 0 0 0 4px #3A2A5C, 0 40px 90px rgba(20,8,50,.55), 0 0 60px rgba(255,210,63,.25); }
+    .device .screen { position: absolute; overflow: hidden; background: #fff; }
+    .device .screen video { position: absolute; }
+    .device .cam { position: absolute; background: #2E2248; border-radius: 99px; }
+
+    .stat { position: absolute; left: 0; width: 1080px; top: 290px; display: flex; flex-direction: column; align-items: center; }
+    .num { font-size: 150px; line-height: .95; font-weight: 900; color: #FFD23F; -webkit-text-stroke: 12px #4B1FA0; paint-order: stroke fill;
+           text-shadow: 0 0 40px rgba(255,210,63,.6); }
+    .lab { font-size: 48px; padding: 10px 32px; margin-top: 8px; }
+    .stk { position: absolute; }
+
+  </style>
+  <div id="root" data-composition-id="sheets" data-width="1080" data-height="1920" data-duration="3.26">
+    <div id="sh-scr" class="clip scrim" data-start="0" data-duration="3.26" data-track-index="0" style="" data-layout-ignore></div>
+    <div id="sh-dev" style="position:absolute;inset:0" data-layout-allow-overflow><div class="device" id="sh-tab" style="left:285.0px;top:560px;width:510px;height:650px;border-radius:46px;"><div class="cam" style="left:250.0px;top:7px;width:10px;height:10px"></div><div class="screen" style="left:20px;top:20px;width:470px;height:610px;border-radius:28px"><video id="sh-v" class="clip" src="assets/footage/v1-gameplay.mp4" muted playsinline data-start="0" data-duration="3.26" data-media-start="202.5" data-track-index="1" style="left:0.0px;top:-64.5px;width:470.0px;height:676.3px"></video></div></div></div>
+    <div id="sh-s" class="clip " data-start="0.78" data-duration="2.48" data-track-index="0" style="inset:0" ><div class="stat" id="sh-sc"><div class="num"><span id="sh-n">0</span>+</div><div class="pill white lab glow">LEMBARAN KERJA</div></div></div>
+    <div id="sh-p" class="clip row" data-start="2.7" data-duration="0.56" data-track-index="0" style="top:1080px" ><div class="pill pink glow" id="sh-pc" style="font-size:44px;padding:12px 32px">BOLEH DICETAK</div></div>
+    <div id="sh-pen" class="clip stk" data-start="0.5" data-duration="2.76" data-track-index="0" style="left:800px;top:600px;width:120px;height:120px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><g transform="rotate(-40 50 50)"><rect x="40" y="8" width="20" height="62" rx="4" fill="#FFC21F" stroke="#fff" stroke-width="5"/><path d="M40 70 L50 92 L60 70Z" fill="#FFE2B8" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><rect x="40" y="8" width="20" height="12" rx="4" fill="#FF5FA2" stroke="#fff" stroke-width="5"/></g></svg></div>
+    <div id="sh-star" class="clip stk" data-start="0.7" data-duration="2.56" data-track-index="0" style="left:150px;top:980px;width:96px;height:96px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><path d="M50 5 L62 36 L95 38 L69 59 L78 92 L50 73 L22 92 L31 59 L5 38 L38 36Z" fill="#FFD23F" stroke="#fff" stroke-width="6" stroke-linejoin="round"/></svg></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sh-scr", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#sh-tab", { x: 700, rotation: 14, opacity: 0 }, { x: 0, rotation: -3, opacity: 1, duration: 0.55, ease: "power3.out" }, 0);
+    tl.fromTo("#sh-sc", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "back.out(1.8)" }, 0.78);
+    (function () { const el = document.querySelector("#sh-n"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 1000, duration: 0.7, ease: "power2.out", onUpdate: () => { el.textContent = Math.round(o.v).toLocaleString("en-US"); } }, 0.78); })();
+    tl.fromTo("#sh-pc", { scale: 1.6, rotation: -8, opacity: 0 }, { scale: 1, rotation: -3, opacity: 1, duration: 0.3, ease: "back.out(2.4)" }, 2.7);
+    tl.fromTo("#sh-pen", { scale: 0, rotation: -40 }, { scale: 1, rotation: 0, duration: 0.4, ease: "back.out(2.5)" }, 0.5);
+    tl.fromTo("#sh-star", { scale: 0, rotation: 40 }, { scale: 1, rotation: 0, duration: 0.4, ease: "back.out(2.5)" }, 0.7);
+    tl.to("#sh-tab", { x: -700, rotation: -12, opacity: 0, duration: 0.3, ease: "power3.in" }, 2.96);
+    tl.to("#sh-sc, #sh-pc, #sh-pen, #sh-star", { opacity: 0, filter: "blur(8px)", scale: 0.95, duration: 0.2, ease: "power2.in" }, 2.96);
+    tl.to("#sh-scr", { opacity: 0, duration: 0.25 }, 2.98);
+    window.__timelines["sheets"] = tl;
+  </script>
+</template>

@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2A1450; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .purple { background: linear-gradient(135deg, #8A4DF0, #6A2FD6); color: #fff; }
+    .yellow { background: linear-gradient(135deg, #FFE066, #FFC21F); color: #2A1450; }
+    .pink { background: linear-gradient(135deg, #F0509A, #D52C78); color: #fff; }
+    .white { background: #fff; color: #2A1450; }
+    .glow { box-shadow: 0 0 0 5px rgba(255,255,255,.9), 0 10px 28px rgba(91,44,160,.35), 0 0 46px rgba(255,210,63,.45); }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(42,20,80,.72), rgba(123,63,228,.62) 55%, rgba(224,54,127,.55)); }
+    .device { position: absolute; background: #1B1230; box-shadow: 0 0 0 4px #3A2A5C, 0 40px 90px rgba(20,8,50,.55), 0 0 60px rgba(255,210,63,.25); }
+    .device .screen { position: absolute; overflow: hidden; background: #fff; }
+    .device .screen video { position: absolute; }
+    .device .cam { position: absolute; background: #2E2248; border-radius: 99px; }
+
+    #pr-p { top: 1030px; align-items: center; }
+    .rm { font-size: 112px; line-height: 1; font-weight: 900; color: #FFD23F; -webkit-text-stroke: 13px #4B1FA0; paint-order: stroke fill;
+          text-shadow: 0 0 46px rgba(255,210,63,.7), 0 10px 0 rgba(75,31,160,.35); }
+    .sah { font-size: 44px; padding: 6px 26px; margin-left: 14px; }
+    .term { font-size: 50px; padding: 14px 38px; }
+
+  </style>
+  <div id="root" data-composition-id="price" data-width="1080" data-height="1920" data-duration="7.06">
+    <div id="pr-p" class="clip row" data-start="1.24" data-duration="5.82" data-track-index="0" style="" ><div id="pr-pc" style="display:flex;align-items:center"><div class="rm">RM39.90</div><div class="pill pink sah glow" id="pr-sh">SAHAJA!</div></div></div>
+    <div id="pr-t1" class="clip row" data-start="3.56" data-duration="1.72" data-track-index="0" style="top:306px" ><div class="pill yellow term glow" id="pr-t1c">BAYAR SEKALI</div></div>
+    <div id="pr-t2" class="clip row" data-start="5.3" data-duration="1.76" data-track-index="0" style="top:306px" ><div class="pill pink term glow" id="pr-t2c" style="font-size:44px">TIADA LANGGANAN BULANAN</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#pr-pc", { scale: 0.3, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(2)" }, 1.24);
+    tl.fromTo("#pr-sh", { scale: 1.8, rotation: -10, opacity: 0 }, { scale: 1, rotation: -4, opacity: 1, duration: 0.3, ease: "back.out(2.4)" }, 2.12);
+    tl.fromTo("#pr-t1c", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "back.out(1.8)" }, 3.56);
+    tl.to("#pr-t1c", { opacity: 0, filter: "blur(8px)", scale: 0.95, duration: 0.14, ease: "power2.in" }, 5.14);
+    tl.fromTo("#pr-t2c", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "back.out(1.8)" }, 5.3);
+    tl.to("#pr-pc, #pr-t2c", { opacity: 0, filter: "blur(8px)", scale: 0.95, duration: 0.18, ease: "power2.in" }, 6.86);
+    window.__timelines["price"] = tl;
+  </script>
+</template>

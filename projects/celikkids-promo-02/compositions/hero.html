@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2A1450; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .purple { background: linear-gradient(135deg, #8A4DF0, #6A2FD6); color: #fff; }
+    .yellow { background: linear-gradient(135deg, #FFE066, #FFC21F); color: #2A1450; }
+    .pink { background: linear-gradient(135deg, #F0509A, #D52C78); color: #fff; }
+    .white { background: #fff; color: #2A1450; }
+    .glow { box-shadow: 0 0 0 5px rgba(255,255,255,.9), 0 10px 28px rgba(91,44,160,.35), 0 0 46px rgba(255,210,63,.45); }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(42,20,80,.72), rgba(123,63,228,.62) 55%, rgba(224,54,127,.55)); }
+    .device { position: absolute; background: #1B1230; box-shadow: 0 0 0 4px #3A2A5C, 0 40px 90px rgba(20,8,50,.55), 0 0 60px rgba(255,210,63,.25); }
+    .device .screen { position: absolute; overflow: hidden; background: #fff; }
+    .device .screen video { position: absolute; }
+    .device .cam { position: absolute; background: #2E2248; border-radius: 99px; }
+
+    #hr-bg { position: absolute; inset: 0; background: radial-gradient(circle at 50% 38%, #FFE7A8 0%, #FDE4F2 32%, #E7DAFF 62%, #CDB4FF 100%); }
+    #hr-ray { position: absolute; left: 540px; top: 1000px; width: 1600px; height: 1600px; margin: -800px 0 0 -800px; border-radius: 50%;
+              background: repeating-conic-gradient(from 0deg, rgba(255,255,255,.28) 0deg 8deg, rgba(255,255,255,0) 8deg 20deg); }
+    .hr-l { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: 1; }
+    #hr-l1 { top: 300px; font-size: 92px; color: #fff; -webkit-text-stroke: 14px #4B1FA0; paint-order: stroke fill;
+             text-shadow: 0 10px 0 rgba(75,31,160,.35), 0 0 40px rgba(255,255,255,.6); }
+    #hr-l2 { top: 410px; font-size: 92px; color: #FFD23F; -webkit-text-stroke: 14px #4B1FA0; paint-order: stroke fill;
+             text-shadow: 0 10px 0 rgba(75,31,160,.35), 0 0 40px rgba(255,210,63,.6); }
+    .w { display: inline-block; }
+
+  </style>
+  <div id="root" data-composition-id="hero" data-width="1080" data-height="1920" data-duration="4.9">
+    <div id="hr-bgc" class="clip " data-start="0" data-duration="4.9" data-track-index="0" style="inset:0" data-layout-ignore><div id="hr-bg"></div><div id="hr-ray"></div></div>
+    <div id="hr-dev" style="position:absolute;inset:0" data-layout-allow-overflow><div class="device" id="hr-tab" style="left:170.0px;top:560px;width:740px;height:970px;border-radius:46px;"><div class="cam" style="left:365.0px;top:7px;width:10px;height:10px"></div><div class="screen" style="left:20px;top:20px;width:700px;height:930px;border-radius:28px"><video id="hr-v" class="clip" src="assets/footage/gameplay2.mp4" muted playsinline data-start="0" data-duration="4.9" data-media-start="299" data-track-index="1" style="left:0.0px;top:-68.3px;width:700.0px;height:1007.3px"></video></div></div></div>
+    <div id="hr-conf" class="clip " data-start="0.3" data-duration="2.2" data-track-index="0" style="inset:0" data-layout-ignore><div id="hr-c0" style="position:absolute;left:540px;top:760px;width:14px;height:8px;border-radius:3px;background:#FFFFFF"></div><div id="hr-c1" style="position:absolute;left:540px;top:760px;width:10px;height:10px;border-radius:50%;background:#8A4DF0"></div><div id="hr-c2" style="position:absolute;left:540px;top:760px;width:14px;height:8px;border-radius:3px;background:#FF5FA2"></div><div id="hr-c3" style="position:absolute;left:540px;top:760px;width:16px;height:7px;border-radius:3px;background:#FFD23F"></div><div id="hr-c4" style="position:absolute;left:540px;top:760px;width:16px;height:7px;border-radius:3px;background:#33C6D6"></div><div id="hr-c5" style="position:absolute;left:540px;top:760px;width:14px;height:8px;border-radius:3px;background:#33C6D6"></div><div id="hr-c6" style="position:absolute;left:540px;top:760px;width:10px;height:10px;border-radius:50%;background:#FFFFFF"></div><div id="hr-c7" style="position:absolute;left:540px;top:760px;width:10px;height:10px;border-radius:50%;background:#FFFFFF"></div><div id="hr-c8" style="position:absolute;left:540px;top:760px;width:16px;height:7px;border-radius:3px;background:#FF5FA2"></div><div id="hr-c9" style="position:absolute;left:540px;top:760px;width:10px;height:10px;border-radius:50%;background:#FFD23F"></div><div id="hr-c10" style="position:absolute;left:540px;top:760px;width:14px;height:8px;border-radius:3px;background:#FFD23F"></div><div id="hr-c11" style="position:absolute;left:540px;top:760px;width:10px;height:10px;border-radius:50%;background:#FFFFFF"></div><div id="hr-c12" style="position:absolute;left:540px;top:760px;width:10px;height:10px;border-radius:50%;background:#8A4DF0"></div><div id="hr-c13" style="position:absolute;left:540px;top:760px;width:10px;height:10px;border-radius:50%;background:#33C6D6"></div><div id="hr-c14" style="position:absolute;left:540px;top:760px;width:16px;height:7px;border-radius:3px;background:#8A4DF0"></div><div id="hr-c15" style="position:absolute;left:540px;top:760px;width:16px;height:7px;border-radius:3px;background:#8A4DF0"></div><div id="hr-c16" style="position:absolute;left:540px;top:760px;width:14px;height:8px;border-radius:3px;background:#8A4DF0"></div><div id="hr-c17" style="position:absolute;left:540px;top:760px;width:14px;height:8px;border-radius:3px;background:#FFD23F"></div><div id="hr-c18" style="position:absolute;left:540px;top:760px;width:10px;height:10px;border-radius:50%;background:#8A4DF0"></div><div id="hr-c19" style="position:absolute;left:540px;top:760px;width:16px;height:7px;border-radius:3px;background:#FF5FA2"></div><div id="hr-c20" style="position:absolute;left:540px;top:760px;width:16px;height:7px;border-radius:3px;background:#FFD23F"></div><div id="hr-c21" style="position:absolute;left:540px;top:760px;width:14px;height:8px;border-radius:3px;background:#FFD23F"></div></div>
+    <div id="hr-t1" class="clip " data-start="0" data-duration="4.45" data-track-index="0" style="inset:0" ><div class="hr-l" id="hr-l1"><span class="w" id="hr-w1">JOM</span> <span class="w" id="hr-w2">TEROKAI</span></div></div>
+    <div id="hr-t2" class="clip " data-start="0" data-duration="4.45" data-track-index="0" style="inset:0" ><div class="hr-l" id="hr-l2"><span class="w" id="hr-w3">DUNIA</span> <span class="w" id="hr-w4">CELIK</span> <span class="w" id="hr-w5">KIDS!</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hr-tab", { rotationX: 18, rotationZ: -4, y: 60, scale: 0.92, transformPerspective: 1600, transformOrigin: "50% 100%" }, { rotationX: 0, rotationZ: -2, y: 0, scale: 1, duration: 0.9, ease: "power3.out" }, 0);
+    tl.fromTo("#hr-ray", { rotation: 0 }, { rotation: 40, duration: 4.9, ease: "none" }, 0);
+    tl.fromTo("#hr-w1", { y: 0, scale: 1 }, { keyframes: [{ y: -18, scale: 1.08, duration: 0.14, ease: "power2.out" }, { y: 0, scale: 1, duration: 0.22, ease: "back.out(3)" }], immediateRender: false }, 0.17);
+    tl.fromTo("#hr-w2", { y: 0, scale: 1 }, { keyframes: [{ y: -18, scale: 1.08, duration: 0.14, ease: "power2.out" }, { y: 0, scale: 1, duration: 0.22, ease: "back.out(3)" }], immediateRender: false }, 0.26);
+    tl.fromTo("#hr-w3", { y: 0, scale: 1 }, { keyframes: [{ y: -18, scale: 1.08, duration: 0.14, ease: "power2.out" }, { y: 0, scale: 1, duration: 0.22, ease: "back.out(3)" }], immediateRender: false }, 0.35);
+    tl.fromTo("#hr-w4", { y: 0, scale: 1 }, { keyframes: [{ y: -18, scale: 1.08, duration: 0.14, ease: "power2.out" }, { y: 0, scale: 1, duration: 0.22, ease: "back.out(3)" }], immediateRender: false }, 0.44);
+    tl.fromTo("#hr-w5", { y: 0, scale: 1 }, { keyframes: [{ y: -18, scale: 1.08, duration: 0.14, ease: "power2.out" }, { y: 0, scale: 1, duration: 0.22, ease: "back.out(3)" }], immediateRender: false }, 0.53);
+    tl.fromTo("#hr-c0", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: 22, y: -241, rotation: 54, opacity: 1, duration: 0.31, ease: "power2.out" }, { x: 36, y: 176, rotation: 136, opacity: 0, duration: 0.81, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c1", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: 25, y: -202, rotation: 18, opacity: 1, duration: 0.38, ease: "power2.out" }, { x: 42, y: 244, rotation: 44, opacity: 0, duration: 0.96, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c2", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: 66, y: -351, rotation: 104, opacity: 1, duration: 0.40, ease: "power2.out" }, { x: 111, y: 45, rotation: 261, opacity: 0, duration: 0.83, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c3", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -98, y: -167, rotation: -12, opacity: 1, duration: 0.41, ease: "power2.out" }, { x: -163, y: 318, rotation: -29, opacity: 0, duration: 1.15, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c4", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -52, y: -336, rotation: 188, opacity: 1, duration: 0.43, ease: "power2.out" }, { x: -86, y: 39, rotation: 470, opacity: 0, duration: 0.84, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c5", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -139, y: -372, rotation: 55, opacity: 1, duration: 0.35, ease: "power2.out" }, { x: -232, y: 1, rotation: 137, opacity: 0, duration: 1.00, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c6", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -73, y: -289, rotation: 175, opacity: 1, duration: 0.40, ease: "power2.out" }, { x: -122, y: 123, rotation: 437, opacity: 0, duration: 1.17, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c7", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: 84, y: -196, rotation: 201, opacity: 1, duration: 0.44, ease: "power2.out" }, { x: 140, y: 288, rotation: 502, opacity: 0, duration: 1.03, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c8", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: 65, y: -377, rotation: -162, opacity: 1, duration: 0.37, ease: "power2.out" }, { x: 109, y: -48, rotation: -406, opacity: 0, duration: 1.06, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c9", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -77, y: -175, rotation: -207, opacity: 1, duration: 0.36, ease: "power2.out" }, { x: -128, y: 319, rotation: -518, opacity: 0, duration: 0.97, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c10", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: 52, y: -328, rotation: 37, opacity: 1, duration: 0.38, ease: "power2.out" }, { x: 86, y: 31, rotation: 93, opacity: 0, duration: 1.17, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c11", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -130, y: -168, rotation: -169, opacity: 1, duration: 0.38, ease: "power2.out" }, { x: -217, y: 94, rotation: -423, opacity: 0, duration: 1.18, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c12", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: 54, y: -194, rotation: 159, opacity: 1, duration: 0.35, ease: "power2.out" }, { x: 91, y: 77, rotation: 397, opacity: 0, duration: 1.18, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c13", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -19, y: -274, rotation: 41, opacity: 1, duration: 0.38, ease: "power2.out" }, { x: -32, y: 153, rotation: 103, opacity: 0, duration: 1.05, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c14", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -34, y: -318, rotation: -86, opacity: 1, duration: 0.45, ease: "power2.out" }, { x: -56, y: 3, rotation: -215, opacity: 0, duration: 1.01, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c15", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -240, y: -251, rotation: -207, opacity: 1, duration: 0.39, ease: "power2.out" }, { x: -401, y: 159, rotation: -518, opacity: 0, duration: 1.05, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c16", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -17, y: -309, rotation: 89, opacity: 1, duration: 0.41, ease: "power2.out" }, { x: -28, y: 42, rotation: 224, opacity: 0, duration: 0.81, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c17", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: 228, y: -215, rotation: 40, opacity: 1, duration: 0.35, ease: "power2.out" }, { x: 380, y: 163, rotation: 100, opacity: 0, duration: 0.95, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c18", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: 169, y: -218, rotation: -171, opacity: 1, duration: 0.42, ease: "power2.out" }, { x: 282, y: 247, rotation: -427, opacity: 0, duration: 1.19, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c19", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -93, y: -209, rotation: -113, opacity: 1, duration: 0.33, ease: "power2.out" }, { x: -156, y: 260, rotation: -282, opacity: 0, duration: 0.97, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c20", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -196, y: -231, rotation: 144, opacity: 1, duration: 0.37, ease: "power2.out" }, { x: -326, y: 116, rotation: 360, opacity: 0, duration: 1.14, ease: "power1.in" }] }, 0.35);
+    tl.fromTo("#hr-c21", { x: 0, y: 0, rotation: 0, opacity: 1 }, { keyframes: [{ x: -80, y: -303, rotation: -21, opacity: 1, duration: 0.33, ease: "power2.out" }, { x: -134, y: 187, rotation: -53, opacity: 0, duration: 0.85, ease: "power1.in" }] }, 0.35);
+    tl.to("#hr-tab", { scale: 2.3, rotationZ: 0, y: -140, duration: 0.55, ease: "power3.in" }, 4.3);
+    tl.to("#hr-tab", { opacity: 0, duration: 0.2, ease: "power1.in" }, 4.62);
+    tl.to("#hr-l1, #hr-l2", { y: -80, opacity: 0, filter: "blur(10px)", duration: 0.25, ease: "power2.in" }, 4.2);
+    tl.to("#hr-bg, #hr-ray", { opacity: 0, duration: 0.3, ease: "power1.in" }, 4.55);
+    window.__timelines["hero"] = tl;
+  </script>
+</template>

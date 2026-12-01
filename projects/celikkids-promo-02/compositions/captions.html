@@ -1,0 +1,116 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2A1450; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .purple { background: linear-gradient(135deg, #8A4DF0, #6A2FD6); color: #fff; }
+    .yellow { background: linear-gradient(135deg, #FFE066, #FFC21F); color: #2A1450; }
+    .pink { background: linear-gradient(135deg, #F0509A, #D52C78); color: #fff; }
+    .white { background: #fff; color: #2A1450; }
+    .glow { box-shadow: 0 0 0 5px rgba(255,255,255,.9), 0 10px 28px rgba(91,44,160,.35), 0 0 46px rgba(255,210,63,.45); }
+    .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(42,20,80,.72), rgba(123,63,228,.62) 55%, rgba(224,54,127,.55)); }
+    .device { position: absolute; background: #1B1230; box-shadow: 0 0 0 4px #3A2A5C, 0 40px 90px rgba(20,8,50,.55), 0 0 60px rgba(255,210,63,.25); }
+    .device .screen { position: absolute; overflow: hidden; background: #fff; }
+    .device .screen video { position: absolute; }
+    .device .cam { position: absolute; background: #2E2248; border-radius: 99px; }
+
+    .cap { position: absolute; left: 70px; width: 940px; bottom: 680px; display: flex; justify-content: center; text-align: center; }
+    .cap > div { font-size: 60px; line-height: 1.12; font-weight: 900; color: #fff;
+                 -webkit-text-stroke: 11px #2A1450; paint-order: stroke fill;
+                 text-shadow: 0 6px 0 rgba(42,20,80,.5), 0 0 24px rgba(42,20,80,.35); }
+    .hl { color: #FFD23F; }
+    .brand { color: #fff; background: linear-gradient(135deg, #8A4DF0, #6A2FD6); border-radius: 18px; padding: 0 16px;
+             -webkit-text-stroke: 0; text-shadow: none; box-shadow: 0 6px 0 #4B1FA0; }
+
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920" data-duration="52">
+    <div id="cp-00" class="clip cap" data-start="0" data-duration="1.82" data-track-index="0" style="" ><div id="cp-00t">Anak suka main <span class="hl">telefon,</span></div></div>
+    <div id="cp-01" class="clip cap" data-start="1.95" data-duration="1.1" data-track-index="0" style="" ><div id="cp-01t">tapi tak tahu</div></div>
+    <div id="cp-02" class="clip cap" data-start="3.05" data-duration="1.4" data-track-index="0" style="" ><div id="cp-02t">nak bagi anak <span class="hl">belajar</span> apa?</div></div>
+    <div id="cp-03" class="clip cap" data-start="4.45" data-duration="2.03" data-track-index="0" style="" ><div id="cp-03t">Jom kenali <span class="brand">Celik Kids!</span></div></div>
+    <div id="cp-04" class="clip cap" data-start="7.01" data-duration="2.33" data-track-index="0" style="" ><div id="cp-04t"><span class="hl">379</span> permainan pendidikan,</div></div>
+    <div id="cp-05" class="clip cap" data-start="9.35" data-duration="2.06" data-track-index="0" style="" ><div id="cp-05t"><span class="hl">30</span> <span class="hl">dunia</span> pembelajaran,</div></div>
+    <div id="cp-06" class="clip cap" data-start="11.41" data-duration="2.01" data-track-index="0" style="" ><div id="cp-06t">semuanya dalam <span class="hl">satu</span> <span class="hl">platform.</span></div></div>
+    <div id="cp-07" class="clip cap" data-start="13.47" data-duration="1.2" data-track-index="0" style="" ><div id="cp-07t">Anak-anak boleh belajar</div></div>
+    <div id="cp-08" class="clip cap" data-start="14.67" data-duration="1.82" data-track-index="0" style="" ><div id="cp-08t">mengenal <span class="hl">huruf,</span> <span class="hl">mengira,</span></div></div>
+    <div id="cp-09" class="clip cap" data-start="16.49" data-duration="1.86" data-track-index="0" style="" ><div id="cp-09t"><span class="hl">membaca,</span> bahasa <span class="hl">Inggeris,</span></div></div>
+    <div id="cp-10" class="clip cap" data-start="18.35" data-duration="1.08" data-track-index="0" style="" ><div id="cp-10t"><span class="hl">sains</span> dan <span class="hl">jawi</span></div></div>
+    <div id="cp-11" class="clip cap" data-start="19.43" data-duration="1.32" data-track-index="0" style="" ><div id="cp-11t">sambil <span class="hl">bermain.</span></div></div>
+    <div id="cp-12" class="clip cap" data-start="20.75" data-duration="1.8" data-track-index="0" style="" ><div id="cp-12t">Hei, bukan itu sahaja!</div></div>
+    <div id="cp-13" class="clip cap" data-start="22.55" data-duration="1.96" data-track-index="0" style="" ><div id="cp-13t">Ada juga <span class="hl">lagu</span> pendidikan,</div></div>
+    <div id="cp-14" class="clip cap" data-start="24.51" data-duration="1.38" data-track-index="0" style="" ><div id="cp-14t"><span class="hl">video,</span> <span class="hl">buku</span> <span class="hl">cerita</span></div></div>
+    <div id="cp-15" class="clip cap" data-start="25.89" data-duration="2.12" data-track-index="0" style="" ><div id="cp-15t">dan lebih <span class="hl">seribu</span> <span class="hl">lembaran</span> <span class="hl">kerja</span></div></div>
+    <div id="cp-16" class="clip cap" data-start="28.01" data-duration="1.1" data-track-index="0" style="" ><div id="cp-16t">yang boleh <span class="hl">dicetak.</span></div></div>
+    <div id="cp-17" class="clip cap" data-start="29.11" data-duration="1.46" data-track-index="0" style="" ><div id="cp-17t">Ibu ayah juga boleh</div></div>
+    <div id="cp-18" class="clip cap" data-start="30.57" data-duration="1.14" data-track-index="0" style="" ><div id="cp-18t"><span class="hl">memantau</span> perkembangan</div></div>
+    <div id="cp-19" class="clip cap" data-start="31.71" data-duration="1.16" data-track-index="0" style="" ><div id="cp-19t">pembelajaran anak.</div></div>
+    <div id="cp-20" class="clip cap" data-start="32.87" data-duration="3.37" data-track-index="0" style="" ><div id="cp-20t">Paling best, hanya <span class="hl">RM39.90.</span></div></div>
+    <div id="cp-21" class="clip cap" data-start="36.41" data-duration="1.74" data-track-index="0" style="" ><div id="cp-21t">Bayar <span class="hl">sekali</span> sahaja.</div></div>
+    <div id="cp-22" class="clip cap" data-start="38.15" data-duration="1.76" data-track-index="0" style="" ><div id="cp-22t">Tak perlu bayar <span class="hl">setiap</span> <span class="hl">bulan.</span></div></div>
+    <div id="cp-23" class="clip cap" data-start="39.91" data-duration="1.24" data-track-index="0" style="" ><div id="cp-23t">Jom cuba <span class="hl">demo</span> <span class="hl">percuma</span></div></div>
+    <div id="cp-24" class="clip cap" data-start="41.15" data-duration="1.7" data-track-index="0" style="" ><div id="cp-24t">di <span class="brand">celikkids.net.</span></div></div>
+    <div id="cp-25" class="clip cap" data-start="42.85" data-duration="0.92" data-track-index="0" style="" ><div id="cp-25t"><span class="brand">Celik Kids.</span></div></div>
+    <div id="cp-26" class="clip cap" data-start="43.77" data-duration="1.74" data-track-index="0" style="" ><div id="cp-26t">Belajar sambil <span class="hl">bermain.</span></div></div>
+    <div id="cp-27" class="clip cap" data-start="45.51" data-duration="1.99" data-track-index="0" style="" ><div id="cp-27t">Meneroka sambil <span class="hl">bergembira.</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.to("#cp-00t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 1.74);
+    tl.fromTo("#cp-01t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 1.95);
+    tl.to("#cp-01t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 2.97);
+    tl.fromTo("#cp-02t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 3.05);
+    tl.to("#cp-02t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 4.37);
+    tl.fromTo("#cp-03t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 4.45);
+    tl.to("#cp-03t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 6.4);
+    tl.fromTo("#cp-04t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 7.01);
+    tl.to("#cp-04t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 9.26);
+    tl.fromTo("#cp-05t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 9.35);
+    tl.to("#cp-05t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 11.33);
+    tl.fromTo("#cp-06t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 11.41);
+    tl.to("#cp-06t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 13.34);
+    tl.fromTo("#cp-07t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 13.47);
+    tl.to("#cp-07t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 14.59);
+    tl.fromTo("#cp-08t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 14.67);
+    tl.to("#cp-08t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 16.41);
+    tl.fromTo("#cp-09t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 16.49);
+    tl.to("#cp-09t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 18.27);
+    tl.fromTo("#cp-10t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 18.35);
+    tl.to("#cp-10t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 19.35);
+    tl.fromTo("#cp-11t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 19.43);
+    tl.to("#cp-11t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 20.67);
+    tl.fromTo("#cp-12t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 20.75);
+    tl.to("#cp-12t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 22.47);
+    tl.fromTo("#cp-13t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 22.55);
+    tl.to("#cp-13t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 24.43);
+    tl.fromTo("#cp-14t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 24.51);
+    tl.to("#cp-14t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 25.81);
+    tl.fromTo("#cp-15t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 25.89);
+    tl.to("#cp-15t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 27.93);
+    tl.fromTo("#cp-16t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 28.01);
+    tl.to("#cp-16t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 29.03);
+    tl.fromTo("#cp-17t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 29.11);
+    tl.to("#cp-17t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 30.49);
+    tl.fromTo("#cp-18t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 30.57);
+    tl.to("#cp-18t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 31.63);
+    tl.fromTo("#cp-19t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 31.71);
+    tl.to("#cp-19t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 32.79);
+    tl.fromTo("#cp-20t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 32.87);
+    tl.to("#cp-20t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 36.16);
+    tl.fromTo("#cp-21t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 36.41);
+    tl.to("#cp-21t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 38.07);
+    tl.fromTo("#cp-22t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 38.15);
+    tl.to("#cp-22t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 39.83);
+    tl.fromTo("#cp-23t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 39.91);
+    tl.to("#cp-23t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 41.07);
+    tl.fromTo("#cp-24t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 41.15);
+    tl.to("#cp-24t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 42.77);
+    tl.fromTo("#cp-25t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 42.85);
+    tl.to("#cp-25t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 43.69);
+    tl.fromTo("#cp-26t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 43.77);
+    tl.to("#cp-26t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 45.43);
+    tl.fromTo("#cp-27t", { scale: 0.88, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(2)" }, 45.51);
+    tl.to("#cp-27t", { opacity: 0, duration: 0.08, ease: "power2.in" }, 47.42);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>
