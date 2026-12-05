@@ -1,0 +1,54 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Poppins', sans-serif; color: #fff; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; text-align: center; }
+    .w { display: inline-block; }
+    .lav { background: linear-gradient(90deg, #E7D9FF, #C9B3F2 45%, #F4A9E0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+    .title { font-weight: 800; line-height: 1.08; letter-spacing: -1px; max-width: 960px; text-shadow: 0 10px 34px rgba(15,0,30,.5); }
+    .rule { width: 140px; height: 6px; border-radius: 6px; background: linear-gradient(90deg, #C9B3F2, #F4A9E0); transform-origin: 50% 50%; }
+    .ptag { display: flex; align-items: center; gap: 16px; font-size: 44px; font-weight: 700; letter-spacing: 4px; color: #39153B;
+             background: #fff; padding: 14px 38px; border-radius: 999px; box-shadow: 0 16px 40px rgba(15,0,30,.4), 0 0 0 6px rgba(201,179,242,.45); }
+    .dot { width: 16px; height: 16px; border-radius: 50%; background: #6B2FA8; box-shadow: 0 0 14px #C9B3F2; }
+    .win { left: 100px; top: 470px; width: 880px; height: 1114px; border-radius: 46px; overflow: hidden; }
+    .sweep { position: absolute; top: -200px; left: 0; width: 260px; height: 1514px; 
+              background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.55), rgba(255,255,255,0)); }
+
+  </style>
+  <div id="root" data-composition-id="overlays" data-width="1080" data-height="1920" data-duration="25">
+    <div id="t1" class="clip row" data-start="3.15" data-duration="6.7" data-track-index="0" style="top:298px" ><div class="title" id="t1c" style="font-size:88px"><span class="w" id="t1w0">Kenali</span> <span class="w lav" id="t1w1">Jooaracat</span></div></div>
+    <div id="t2" class="clip row" data-start="10.1" data-duration="9.8" data-track-index="0" style="top:298px" ><div class="title" id="t2c" style="font-size:64px"><span class="w" id="t2w0">Pilihan</span> <span class="w" id="t2w1">Produk</span> <span class="w lav" id="t2w2">Penjagaan</span> <span class="w lav" id="t2w3">Kucing</span></div></div>
+    <div id="t1u" class="clip row" data-start="3.6" data-duration="6.2" data-track-index="0" style="top:404px" ><div class="rule" id="t1ul"></div></div>
+    <div id="sw0" class="clip win" data-start="3.25" data-duration="0.9" data-track-index="0" style="" data-layout-ignore><div class="sweep" id="sw0c"></div></div>
+    <div id="sw1" class="clip win" data-start="5" data-duration="0.9" data-track-index="0" style="" data-layout-ignore><div class="sweep" id="sw1c"></div></div>
+    <div id="sw2" class="clip win" data-start="7.4" data-duration="0.9" data-track-index="0" style="" data-layout-ignore><div class="sweep" id="sw2c"></div></div>
+    <div id="sw3" class="clip win" data-start="10" data-duration="0.9" data-track-index="0" style="" data-layout-ignore><div class="sweep" id="sw3c"></div></div>
+    <div id="sw4" class="clip win" data-start="12.8" data-duration="0.9" data-track-index="0" style="" data-layout-ignore><div class="sweep" id="sw4c"></div></div>
+    <div id="sw5" class="clip win" data-start="20" data-duration="0.9" data-track-index="0" style="" data-layout-ignore><div class="sweep" id="sw5c"></div></div>
+    <div id="sw6" class="clip win" data-start="22.5" data-duration="0.9" data-track-index="0" style="" data-layout-ignore><div class="sweep" id="sw6c"></div></div>
+    <div id="sw7" class="clip win" data-start="25.6" data-duration="0.9" data-track-index="0" style="" data-layout-ignore><div class="sweep" id="sw7c"></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#t1w0", { y: 40, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 3.15);
+    tl.fromTo("#t1w1", { y: 40, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 3.24);
+    tl.to("#t1c", { y: -40, opacity: 0, filter: "blur(10px)", duration: 0.3, ease: "power2.in" }, 9.55);
+    tl.fromTo("#t2w0", { y: 40, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 10.1);
+    tl.fromTo("#t2w1", { y: 40, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 10.19);
+    tl.fromTo("#t2w2", { y: 40, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 10.28);
+    tl.fromTo("#t2w3", { y: 40, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 10.37);
+    tl.to("#t2c", { y: -40, opacity: 0, filter: "blur(10px)", duration: 0.3, ease: "power2.in" }, 19.6);
+    tl.fromTo("#t1ul", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "expo.out" }, 3.6);
+    tl.to("#t1ul", { opacity: 0, duration: 0.25 }, 9.55);
+    tl.fromTo("#sw0c", { x: -700, rotation: 18 }, { x: 1300, rotation: 18, duration: 0.85, ease: "power2.inOut" }, 3.25);
+    tl.fromTo("#sw1c", { x: -700, rotation: 18 }, { x: 1300, rotation: 18, duration: 0.85, ease: "power2.inOut" }, 5);
+    tl.fromTo("#sw2c", { x: -700, rotation: 18 }, { x: 1300, rotation: 18, duration: 0.85, ease: "power2.inOut" }, 7.4);
+    tl.fromTo("#sw3c", { x: -700, rotation: 18 }, { x: 1300, rotation: 18, duration: 0.85, ease: "power2.inOut" }, 10);
+    tl.fromTo("#sw4c", { x: -700, rotation: 18 }, { x: 1300, rotation: 18, duration: 0.85, ease: "power2.inOut" }, 12.8);
+    tl.fromTo("#sw5c", { x: -700, rotation: 18 }, { x: 1300, rotation: 18, duration: 0.85, ease: "power2.inOut" }, 20);
+    tl.fromTo("#sw6c", { x: -700, rotation: 18 }, { x: 1300, rotation: 18, duration: 0.85, ease: "power2.inOut" }, 22.5);
+    tl.fromTo("#sw7c", { x: -700, rotation: 18 }, { x: 1300, rotation: 18, duration: 0.85, ease: "power2.inOut" }, 25.6);
+    window.__timelines["overlays"] = tl;
+  </script>
+</template>

@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Poppins', sans-serif; color: #fff; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; text-align: center; }
+    .w { display: inline-block; }
+    .lav { background: linear-gradient(90deg, #E7D9FF, #C9B3F2 45%, #F4A9E0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+    #in-badge { left: 390px; top: 360px; width: 300px; height: 300px; border-radius: 50%; overflow: hidden; background: #39153B;
+                box-shadow: 0 0 0 8px rgba(255,255,255,.95), 0 0 0 18px rgba(201,179,242,.35), 0 30px 80px rgba(10,0,20,.55), 0 0 120px rgba(201,179,242,.55); }
+    #in-badge img { position: absolute; left: 18px; top: 12px; width: 264px; }
+    #in-ring { left: 340px; top: 310px; width: 400px; height: 400px; border-radius: 50%; border: 2px solid rgba(255,255,255,.55); }
+    #in-t { top: 700px; font-size: 80px; font-weight: 800; line-height: 1.05; letter-spacing: -1px; flex-direction: column; align-items: center;
+             text-shadow: 0 12px 40px rgba(20,0,40,.45); }
+    #in-sub { top: 905px; font-size: 28px; font-weight: 600; letter-spacing: 4px; color: rgba(255,255,255,.85); }
+    .flare { left: -300px; top: 0; width: 520px; height: 1920px;
+              background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.22) 50%, rgba(255,255,255,0) 100%); }
+
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1080" data-height="1920" data-duration="3.2">
+    <div id="in-ring" class="clip " data-start="0" data-duration="3.2" data-track-index="0" style="" data-layout-ignore></div>
+    <div id="in-badge" class="clip " data-start="0" data-duration="3.2" data-track-index="0" style="" ><img src="assets/img/logo-header.png" alt="Jooaracat"></div>
+    <div id="in-tc" class="clip " data-start="0" data-duration="3.2" data-track-index="0" style="inset:0" ><div id="in-t" class="row"><div><span class="w" id="iw0">Sayangi</span> <span class="w lav" id="iw1">Si</span> <span class="w lav" id="iw2">Bulus</span></div><div><span class="w" id="iw3">Anda</span></div></div></div>
+    <div id="in-s" class="clip " data-start="0" data-duration="3.2" data-track-index="0" style="inset:0" ><div id="in-sub" class="row">JOOARACAT · SINCE 2015</div></div>
+    <div id="in-fl" class="clip " data-start="0.25" data-duration="1.4" data-track-index="0" style="inset:0" data-layout-ignore><div class="flare clip" id="in-flare" style="position:absolute"></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#in-badge", { scale: 0.86, rotation: -8 }, { scale: 1, rotation: 0, duration: 0.9, ease: "back.out(1.6)" }, 0);
+    tl.fromTo("#in-ring", { scale: 0.7, opacity: 0.9 }, { scale: 1.35, opacity: 0, duration: 1.4, ease: "power2.out" }, 0.1);
+    tl.fromTo("#in-flare", { x: 0 }, { x: 1700, duration: 1.2, ease: "power2.inOut" }, 0.25);
+    tl.fromTo("#iw0", { y: 40, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 0.55);
+    tl.fromTo("#iw1", { y: 40, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 0.67);
+    tl.fromTo("#iw2", { y: 40, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 0.79);
+    tl.fromTo("#iw3", { y: 40, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 0.91);
+    tl.fromTo("#in-sub", { opacity: 0, scaleX: 1.25, filter: "blur(6px)" }, { opacity: 1, scaleX: 1, filter: "blur(0px)", duration: 0.9, ease: "expo.out" }, 1.2);
+    tl.to("#in-badge", { y: -305, scale: 0.4, duration: 0.6, ease: "power3.inOut" }, 2.55);
+    tl.to("#in-badge", { opacity: 0, duration: 0.2, ease: "power1.in" }, 2.95);
+    tl.to("#in-t, #in-sub", { y: -160, opacity: 0, filter: "blur(12px)", duration: 0.45, ease: "power2.in" }, 2.5);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>
