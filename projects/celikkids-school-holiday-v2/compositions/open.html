@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #24104F; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; text-align: center; }
+    .w { display: inline-block; }
+    .t3d { font-weight: 900; color: #fff; -webkit-text-stroke: 12px #24104F; paint-order: stroke fill; letter-spacing: -1px;
+            text-shadow: 0 3px 0 #24104F, 0 6px 0 #24104F, 0 9px 0 #24104F, 0 12px 0 #24104F, 0 22px 28px rgba(20,6,60,.5); }
+    .t3d.gold { color: #FFC83D; }
+    .t3d .hl { color: #FFC83D; }
+    .glass { background: linear-gradient(160deg, rgba(255,255,255,.88), rgba(255,255,255,.7)); border-radius: 36px;
+              box-shadow: 0 0 0 4px rgba(255,255,255,.9), 0 24px 60px rgba(20,6,60,.3); }
+
+    #op-v { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 46%, rgba(36,16,79,.0) 30%, rgba(36,16,79,.5) 100%); }
+    #op-a { top: 690px; font-size: 104px; line-height: 1.02; flex-direction: column; align-items: center; }
+    #op-b { top: 1000px; }
+    #op-b div { font-size: 52px; font-weight: 900; color: #24104F; padding: 16px 40px; border-radius: 999px;
+                 background: linear-gradient(180deg, #FFE27A, #FFC83D 60%, #F2A900); box-shadow: 0 8px 0 #C77F00, 0 0 0 6px #fff, 0 20px 44px rgba(20,6,60,.4); }
+    .sw { position: absolute; top: -200px; left: 0; width: 220px; height: 2400px;
+           background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.7), rgba(255,255,255,0)); }
+
+  </style>
+  <div id="root" data-composition-id="open" data-width="1080" data-height="1920" data-duration="4">
+    <div id="op-vc" class="clip " data-start="0" data-duration="4" data-track-index="0" style="inset:0" data-layout-ignore><div id="op-v"></div></div>
+    <div id="op-ac" class="clip " data-start="0" data-duration="3.82" data-track-index="0" style="inset:0" ><div id="op-a" class="row"><div class="t3d"><span class="w" id="oa0">CUTI</span> <span class="w" id="oa1">SEKOLAH</span></div><div class="t3d gold"><span class="w" id="ob0">LEBIH</span> <span class="w" id="ob1">BERMAKNA!</span></div></div></div>
+    <div id="op-bc" class="clip " data-start="1.95" data-duration="1.87" data-track-index="0" style="inset:0" ><div id="op-b" class="row"><div id="op-bi">JOM BELAJAR SAMBIL BERMAIN!</div></div></div>
+    <div id="op-sw" class="clip " data-start="0.6" data-duration="0.9" data-track-index="0" style="inset:0" data-layout-ignore><div class="sw" id="op-swi"></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#oa0", { scale: 1, y: 0 }, { keyframes: [{ scale: 1.14, y: -18, duration: 0.12, ease: "power2.out" }, { scale: 1, y: 0, duration: 0.25, ease: "back.out(3)" }], immediateRender: false }, 0.05);
+    tl.fromTo("#oa1", { scale: 1, y: 0 }, { keyframes: [{ scale: 1.14, y: -18, duration: 0.12, ease: "power2.out" }, { scale: 1, y: 0, duration: 0.25, ease: "back.out(3)" }], immediateRender: false }, 0.17);
+    tl.fromTo("#ob0", { scale: 1, y: 0 }, { keyframes: [{ scale: 1.14, y: -18, duration: 0.12, ease: "power2.out" }, { scale: 1, y: 0, duration: 0.25, ease: "back.out(3)" }], immediateRender: false }, 0.50);
+    tl.fromTo("#ob1", { scale: 1, y: 0 }, { keyframes: [{ scale: 1.14, y: -18, duration: 0.12, ease: "power2.out" }, { scale: 1, y: 0, duration: 0.25, ease: "back.out(3)" }], immediateRender: false }, 0.62);
+    tl.fromTo("#op-swi", { x: -300, rotation: 18 }, { x: 1400, rotation: 18, duration: 0.8, ease: "power2.inOut" }, 0.6);
+    tl.fromTo("#op-bi", { scale: 0.2, opacity: 0, rotation: -10 }, { scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2.4)" }, 1.95);
+    tl.to("#op-a, #op-bi", { opacity: 0, filter: "blur(10px)", scale: 0.92, duration: 0.16, ease: "power2.in" }, 3.82);
+    window.__timelines["open"] = tl;
+  </script>
+</template>

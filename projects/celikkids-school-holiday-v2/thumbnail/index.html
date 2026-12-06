@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <!-- Celik Kids Promo V2 thumbnail: fullscreen gameplay, no device frames -->
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #2A1450; }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: 'Nunito', sans-serif; overflow: hidden; }
+      #shot { position: absolute; left: -110px; top: 420px; width: 1300px; }
+      #grad { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(36,16,79,.92) 0%, rgba(36,16,79,.55) 24%, rgba(36,16,79,0) 40%, rgba(36,16,79,0) 66%, rgba(36,16,79,.75) 82%, rgba(36,16,79,.95) 100%); }
+      .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; text-align: center; }
+      .t3d { font-weight: 900; color: #fff; -webkit-text-stroke: 16px #24104F; paint-order: stroke fill; letter-spacing: -1px; line-height: 1;
+             text-shadow: 0 4px 0 #24104F, 0 8px 0 #24104F, 0 12px 0 #24104F, 0 16px 0 #24104F, 0 26px 34px rgba(0,0,0,.5); }
+      #logo { top: 60px; } #logo img { height: 124px; border-radius: 28px; box-shadow: 0 0 0 5px #fff, 0 14px 30px rgba(0,0,0,.4); }
+      #t1 { top: 225px; font-size: 118px; }
+      #t2 { top: 355px; font-size: 104px; color: #FFC83D; }
+      #burst { position: absolute; left: 290px; top: 820px; width: 500px; height: 500px; border-radius: 50%;
+               background: repeating-conic-gradient(from 0deg, rgba(255,200,61,.55) 0deg 8deg, rgba(255,200,61,0) 8deg 20deg);
+               -webkit-mask: radial-gradient(circle, #000 25%, transparent 70%); mask: radial-gradient(circle, #000 25%, transparent 70%); }
+      #price { position: absolute; left: 700px; top: 1300px; width: 330px; height: 330px; transform: rotate(10deg); }
+      #price svg { position: absolute; inset: 0; }
+      #price .in { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+      #price .h { font-size: 30px; font-weight: 900; color: #24104F; }
+      #price .rm { font-size: 60px; font-weight: 900; color: #24104F; line-height: 1; }
+      #owl { position: absolute; left: 50px; top: 1340px; width: 220px; height: 220px; border-radius: 50%; overflow: hidden; border: 9px solid #fff;
+             box-shadow: 0 0 0 6px #FFC83D, 0 16px 40px rgba(0,0,0,.4); }
+      #owl img { width: 100%; height: 100%; object-fit: cover; }
+      #cta { top: 1660px; }
+      #cta div { font-size: 46px; font-weight: 900; color: #24104F; padding: 14px 40px; border-radius: 999px;
+                 background: linear-gradient(180deg, #FFE27A, #FFC83D 60%, #F2A900); box-shadow: 0 8px 0 #C77F00, 0 0 0 6px #fff; }
+      #url { top: 1770px; font-size: 64px; font-weight: 900; color: #fff; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="thumb" data-start="0" data-duration="1" data-width="1080" data-height="1920">
+      <img id="shot" src="assets/img/ball.png" alt="Kick the Answer" />
+      <div id="grad"></div>
+      <div id="burst"></div>
+      <div class="row" id="logo"><img src="assets/img/logo-app.png" alt="Celik Kids" /></div>
+      <div class="row t3d" id="t1">CUTI SEKOLAH</div>
+      <div class="row t3d" id="t2">LEBIH BERMAKNA!</div>
+      <div id="owl"><img src="assets/img/cikgu-celik.png" alt="Cikgu Celik" /></div>
+      <div id="price">
+        <svg viewBox="0 0 100 100"><polygon points="50,0 59,14 75,7 76,24 93,25 86,41 100,50 86,59 93,75 76,76 75,93 59,86 50,100 41,86 25,93 24,76 7,75 14,59 0,50 14,41 7,25 24,24 25,7 41,14" fill="#FFC83D" stroke="#fff" stroke-width="3"/></svg>
+        <div class="in"><div class="h">HANYA</div><div class="rm">RM39.90</div></div>
+      </div>
+      <div class="row" id="cta"><div>CUBA DEMO PERCUMA!</div></div>
+      <div class="row" id="url">celikkids.net</div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["thumb"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

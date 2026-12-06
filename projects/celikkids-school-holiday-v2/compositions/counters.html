@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #24104F; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; text-align: center; }
+    .w { display: inline-block; }
+    .t3d { font-weight: 900; color: #fff; -webkit-text-stroke: 12px #24104F; paint-order: stroke fill; letter-spacing: -1px;
+            text-shadow: 0 3px 0 #24104F, 0 6px 0 #24104F, 0 9px 0 #24104F, 0 12px 0 #24104F, 0 22px 28px rgba(20,6,60,.5); }
+    .t3d.gold { color: #FFC83D; }
+    .t3d .hl { color: #FFC83D; }
+    .glass { background: linear-gradient(160deg, rgba(255,255,255,.88), rgba(255,255,255,.7)); border-radius: 36px;
+              box-shadow: 0 0 0 4px rgba(255,255,255,.9), 0 24px 60px rgba(20,6,60,.3); }
+
+    .cnt { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center; }
+    .num { font-size: 230px; line-height: .92; }
+    .lab { font-size: 46px; font-weight: 900; color: #fff; padding: 12px 34px; border-radius: 999px; margin-top: 10px;
+            box-shadow: 0 8px 0 rgba(20,6,60,.35), 0 0 0 5px #fff, 0 18px 40px rgba(20,6,60,.35); }
+    #ct-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(36,16,79,.5) 0%, rgba(36,16,79,.15) 40%, rgba(36,16,79,.15) 60%, rgba(36,16,79,.5) 100%); }
+
+  </style>
+  <div id="root" data-composition-id="counters" data-width="1080" data-height="1920" data-duration="6">
+    <div id="ct-s" class="clip " data-start="0.3" data-duration="5.7" data-track-index="0" style="inset:0" data-layout-ignore><div id="ct-shade" style="opacity:0"></div></div>
+    <div id="ct-a" class="clip " data-start="0.4" data-duration="5.6" data-track-index="0" style="inset:0" ><div class="cnt" id="ct-ac" style="top:330px"><div class="t3d gold num" id="ct-n1">0</div><div class="lab" style="background:linear-gradient(180deg,#5FD0FF,#1E8FD8)">PERMAINAN PENDIDIKAN</div></div></div>
+    <div id="ct-b" class="clip " data-start="2.9" data-duration="3.1" data-track-index="0" style="inset:0" ><div class="cnt" id="ct-bc" style="top:740px"><div class="t3d gold num" id="ct-n2">0</div><div class="lab" style="background:linear-gradient(180deg,#FF7EB6,#D8337E)">DUNIA PEMBELAJARAN</div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ct-shade", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.3);
+    tl.fromTo("#ct-ac", { scale: 0.4, opacity: 0, y: 80 }, { scale: 1, opacity: 1, y: 0, duration: 0.55, ease: "back.out(1.9)" }, 0.4);
+    (function () { const el = document.querySelector("#ct-n1"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 380, duration: 1.2, ease: "power3.out", onUpdate: () => { el.textContent = "" + Math.round(o.v).toLocaleString("en-US"); } }, 0.4); })();
+    tl.fromTo("#ct-bc", { scale: 0.4, opacity: 0, y: 80 }, { scale: 1, opacity: 1, y: 0, duration: 0.55, ease: "back.out(1.9)" }, 2.9);
+    (function () { const el = document.querySelector("#ct-n2"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 30, duration: 0.8, ease: "power3.out", onUpdate: () => { el.textContent = "" + Math.round(o.v).toLocaleString("en-US"); } }, 2.9); })();
+    tl.to("#ct-ac, #ct-bc", { opacity: 0, filter: "blur(10px)", scale: 0.92, duration: 0.2, ease: "power2.in" }, 5.78);
+    tl.to("#ct-shade", { opacity: 0, duration: 0.2 }, 5.8);
+    window.__timelines["counters"] = tl;
+  </script>
+</template>

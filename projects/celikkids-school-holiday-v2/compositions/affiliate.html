@@ -1,0 +1,60 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #24104F; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; text-align: center; }
+    .w { display: inline-block; }
+    .t3d { font-weight: 900; color: #fff; -webkit-text-stroke: 12px #24104F; paint-order: stroke fill; letter-spacing: -1px;
+            text-shadow: 0 3px 0 #24104F, 0 6px 0 #24104F, 0 9px 0 #24104F, 0 12px 0 #24104F, 0 22px 28px rgba(20,6,60,.5); }
+    .t3d.gold { color: #FFC83D; }
+    .t3d .hl { color: #FFC83D; }
+    .glass { background: linear-gradient(160deg, rgba(255,255,255,.88), rgba(255,255,255,.7)); border-radius: 36px;
+              box-shadow: 0 0 0 4px rgba(255,255,255,.9), 0 24px 60px rgba(20,6,60,.3); }
+
+    #af-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(36,16,79,.82) 0%, rgba(60,24,110,.7) 50%, rgba(120,60,10,.55) 100%); }
+    #af-a { top: 330px; font-size: 92px; }
+    #af-b { top: 470px; font-size: 70px; line-height: 1.05; flex-direction: column; align-items: center; }
+    #af-c { top: 760px; }
+    #af-c div { position: relative; overflow: hidden; font-size: 52px; font-weight: 900; color: #24104F; padding: 18px 46px; border-radius: 999px;
+                 background: linear-gradient(180deg, #FFE9A0, #FFC83D 55%, #E89B00); box-shadow: 0 9px 0 #A86A00, 0 0 0 6px #fff, 0 0 60px rgba(255,200,61,.7); }
+    #af-d { top: 900px; }
+    #af-d div { font-size: 38px; font-weight: 800; color: #FFF6DC; padding: 10px 30px; border-radius: 999px; border: 3px solid rgba(255,200,61,.8);
+                 background: rgba(36,16,79,.55); }
+    .shine { position: absolute; top: -30px; left: -140px; width: 100px; height: 200px;
+              background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.9), rgba(255,255,255,0)); }
+    .gs { position: absolute; }
+
+  </style>
+  <div id="root" data-composition-id="affiliate" data-width="1080" data-height="1920" data-duration="6">
+    <div id="af-s" class="clip " data-start="0" data-duration="6" data-track-index="0" style="inset:0" data-layout-ignore><div id="af-shade"></div></div>
+    <div id="af-ac" class="clip " data-start="0.25" data-duration="5.75" data-track-index="0" style="inset:0" ><div id="af-a" class="row"><div class="t3d"><span class="w" id="aa0">ANAK</span> <span class="w" id="aa1">MENIMBA</span> <span class="w hl" id="aa2">ILMU</span></div></div></div>
+    <div id="af-bc" class="clip " data-start="1.2" data-duration="4.8" data-track-index="0" style="inset:0" ><div id="af-b" class="row"><div class="t3d gold"><span class="w" id="ab0">MAK</span> <span class="w" id="ab1">AYAH</span> <span class="w" id="ab2">BERPELUANG</span></div><div class="t3d gold"><span class="w" id="ac0">JANA</span> <span class="w" id="ac1">KOMISEN</span></div></div></div>
+    <div id="af-cc" class="clip " data-start="2.8" data-duration="3.2" data-track-index="0" style="inset:0" ><div id="af-c" class="row"><div id="af-ci">DAFTAR AFFILIATE PERCUMA<span class="shine" id="af-sh"></span></div></div></div>
+    <div id="af-dc" class="clip " data-start="3.9" data-duration="2.1" data-track-index="0" style="inset:0" ><div id="af-d" class="row"><div id="af-di">Komisen daripada jualan yang layak</div></div></div>
+    <div id="af-g0" class="clip gs" data-start="1" data-duration="5" data-track-index="0" style="left:70px;top:250px;width:70px;height:70px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg10" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg10)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></div>
+    <div id="af-g1" class="clip gs" data-start="1.2" data-duration="4.8" data-track-index="0" style="left:940px;top:250px;width:64px;height:64px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg11" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg11)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></div>
+    <div id="af-g2" class="clip gs" data-start="1.4" data-duration="4.6" data-track-index="0" style="left:60px;top:880px;width:60px;height:60px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg12)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></div>
+    <div id="af-g3" class="clip gs" data-start="1.6" data-duration="4.4" data-track-index="0" style="left:950px;top:880px;width:70px;height:70px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg13" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg13)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#af-shade", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 0);
+    tl.fromTo("#aa0", { scale: 2.2, y: -60, opacity: 0, rotation: -8, filter: "blur(10px)" }, { scale: 1, y: 0, opacity: 1, rotation: 0, filter: "blur(0px)", duration: 0.32, ease: "back.out(2.4)" }, 0.25);
+    tl.fromTo("#aa1", { scale: 2.2, y: -60, opacity: 0, rotation: -8, filter: "blur(10px)" }, { scale: 1, y: 0, opacity: 1, rotation: 0, filter: "blur(0px)", duration: 0.32, ease: "back.out(2.4)" }, 0.35);
+    tl.fromTo("#aa2", { scale: 2.2, y: -60, opacity: 0, rotation: -8, filter: "blur(10px)" }, { scale: 1, y: 0, opacity: 1, rotation: 0, filter: "blur(0px)", duration: 0.32, ease: "back.out(2.4)" }, 0.45);
+    tl.fromTo("#ab0", { scale: 2.2, y: -60, opacity: 0, rotation: -8, filter: "blur(10px)" }, { scale: 1, y: 0, opacity: 1, rotation: 0, filter: "blur(0px)", duration: 0.32, ease: "back.out(2.4)" }, 1.2);
+    tl.fromTo("#ab1", { scale: 2.2, y: -60, opacity: 0, rotation: -8, filter: "blur(10px)" }, { scale: 1, y: 0, opacity: 1, rotation: 0, filter: "blur(0px)", duration: 0.32, ease: "back.out(2.4)" }, 1.29);
+    tl.fromTo("#ab2", { scale: 2.2, y: -60, opacity: 0, rotation: -8, filter: "blur(10px)" }, { scale: 1, y: 0, opacity: 1, rotation: 0, filter: "blur(0px)", duration: 0.32, ease: "back.out(2.4)" }, 1.38);
+    tl.fromTo("#ac0", { scale: 2.2, y: -60, opacity: 0, rotation: -8, filter: "blur(10px)" }, { scale: 1, y: 0, opacity: 1, rotation: 0, filter: "blur(0px)", duration: 0.32, ease: "back.out(2.4)" }, 1.5);
+    tl.fromTo("#ac1", { scale: 2.2, y: -60, opacity: 0, rotation: -8, filter: "blur(10px)" }, { scale: 1, y: 0, opacity: 1, rotation: 0, filter: "blur(0px)", duration: 0.32, ease: "back.out(2.4)" }, 1.59);
+    tl.fromTo("#af-ci", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(2.2)" }, 2.8);
+    tl.fromTo("#af-sh", { x: 0, rotation: 20 }, { x: 900, rotation: 20, duration: 0.8, ease: "power2.inOut" }, 3.3);
+    tl.fromTo("#af-di", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 3.9);
+    tl.fromTo("#af-g0", { scale: 0, rotation: -60 }, { scale: 1, rotation: 0, duration: 0.45, ease: "back.out(2.4)" }, 1);
+    tl.fromTo("#af-g1", { scale: 0, rotation: -60 }, { scale: 1, rotation: 0, duration: 0.45, ease: "back.out(2.4)" }, 1.2);
+    tl.fromTo("#af-g2", { scale: 0, rotation: -60 }, { scale: 1, rotation: 0, duration: 0.45, ease: "back.out(2.4)" }, 1.4);
+    tl.fromTo("#af-g3", { scale: 0, rotation: -60 }, { scale: 1, rotation: 0, duration: 0.45, ease: "back.out(2.4)" }, 1.6);
+    tl.to("#af-a, #af-b, #af-ci, #af-di", { opacity: 0, filter: "blur(10px)", scale: 0.92, duration: 0.18, ease: "power2.in" }, 5.8);
+    window.__timelines["affiliate"] = tl;
+  </script>
+</template>
