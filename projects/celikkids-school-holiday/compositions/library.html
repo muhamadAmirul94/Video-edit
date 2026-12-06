@@ -1,0 +1,53 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2B1660; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; text-align: center; }
+    .w { display: inline-block; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .gloss { position: relative; overflow: hidden; }
+    .gloss::after { content: ""; position: absolute; left: 8%; right: 8%; top: 6%; height: 38%; border-radius: 999px;
+                    background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,0)); }
+    .g-gold { background: linear-gradient(180deg, #FFE27A, #FFC83D 60%, #F2A900); color: #2B1660; box-shadow: 0 8px 0 #C77F00, 0 16px 34px rgba(43,22,96,.28); }
+    .g-sky { background: linear-gradient(180deg, #4CB8F5, #1E8FD8 60%, #1673B5); color: #fff; text-shadow: 0 2px 0 rgba(10,40,90,.35); box-shadow: 0 8px 0 #1E78B5, 0 16px 34px rgba(43,22,96,.28); }
+    .g-lav { background: linear-gradient(180deg, #9C7DFF, #7A52EE 55%, #5E33D6); color: #fff; text-shadow: 0 2px 0 rgba(30,10,80,.35); box-shadow: 0 8px 0 #6040C8, 0 16px 34px rgba(43,22,96,.28); }
+    .g-mint { background: linear-gradient(180deg, #A6F3D6, #5EE0B0 60%, #22B985); color: #2B1660; box-shadow: 0 8px 0 #12906A, 0 16px 34px rgba(43,22,96,.28); }
+    .g-pink { background: linear-gradient(180deg, #FF6FAE, #E83E8C 60%, #C42A72); color: #fff; text-shadow: 0 2px 0 rgba(90,10,50,.35); box-shadow: 0 8px 0 #B82C6C, 0 16px 34px rgba(43,22,96,.28); }
+    .t3d { font-weight: 900; color: #fff; -webkit-text-stroke: 12px #2B1660; paint-order: stroke fill;
+            text-shadow: 0 4px 0 #2B1660, 0 8px 0 #2B1660, 0 12px 0 #2B1660, 0 18px 24px rgba(43,22,96,.45); }
+    .t3d.gold { color: #FFC83D; }
+    .device { position: absolute; background: #1A1233; box-shadow: 0 0 0 4px #3A2D66, 0 40px 90px rgba(30,10,70,.45), 0 0 70px rgba(255,200,61,.25); }
+    .device .screen { position: absolute; overflow: hidden; background: #fff; }
+    .device .screen video { position: absolute; }
+    .device .cam { position: absolute; background: #0B0716; border-radius: 99px; }
+
+    #lb-bg { position: absolute; inset: 0; background: radial-gradient(circle at 50% 30%, #FFF6D0 0%, #FFE0F0 35%, #E4DAFF 65%, #C8E9FF 100%); }
+    #lb-ray { position: absolute; left: 540px; top: 1100px; width: 2000px; height: 2000px; margin: -1000px 0 0 -1000px; border-radius: 50%;
+               background: repeating-conic-gradient(from 0deg, rgba(255,255,255,.35) 0deg 7deg, rgba(255,255,255,0) 7deg 18deg); }
+    .cnt { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; align-items: center; gap: 22px; }
+    .num { font-size: 132px; line-height: 1; }
+    .lab { font-size: 40px; padding: 14px 30px; }
+
+  </style>
+  <div id="root" data-composition-id="library" data-width="1080" data-height="1920" data-duration="6">
+    <div id="lb-b" class="clip " data-start="0" data-duration="6" data-track-index="0" style="inset:0" data-layout-ignore><div id="lb-bg"></div><div id="lb-ray"></div></div>
+    <div id="lb-dev" style="position:absolute;inset:0" data-layout-allow-overflow><div class="device" id="lb-tab" style="left:198.0px;top:610px;width:684px;height:864px;border-radius:48px"><div class="cam" style="left:337.0px;top:8px;width:10px;height:10px"></div><div class="screen" style="left:22px;top:22px;width:640px;height:820px;border-radius:28px"><video id="lb-v" class="clip" src="assets/footage/game.mp4" muted playsinline data-start="0" data-duration="6" data-media-start="26.8" data-track-index="1" style="left:-33.9px;top:-69.1px;width:707.8px;height:1018.5px"></video></div></div></div>
+    <div id="lb-c1" class="clip " data-start="0.45" data-duration="5.55" data-track-index="0" style="inset:0" ><div class="cnt" id="lb-c1c" style="top:300px"><div class="t3d gold num" id="lb-n1">0</div><div class="pill g-sky gloss lab">PERMAINAN PENDIDIKAN</div></div></div>
+    <div id="lb-c2" class="clip " data-start="2.9" data-duration="3.1" data-track-index="0" style="inset:0" ><div class="cnt" id="lb-c2c" style="top:450px"><div class="t3d gold num" id="lb-n2">0</div><div class="pill g-pink gloss lab">DUNIA PEMBELAJARAN</div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#lb-ray", { rotation: 0 }, { rotation: 30, duration: 6, ease: "none" }, 0);
+    tl.fromTo("#lb-tab", { y: 900, rotationX: 30, transformPerspective: 2000 }, { y: 0, rotationX: 0, duration: 0.8, ease: "power3.out" }, 0);
+    tl.fromTo("#lb-tab", { rotationY: 0, transformPerspective: 2000 }, { rotationY: -8, duration: 5.0, ease: "sine.inOut", immediateRender: false }, 0.9);
+    tl.fromTo("#lb-c1c", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.9)" }, 0.45);
+    (function () { const el = document.querySelector("#lb-n1"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 379, duration: 1.0, ease: "power2.out", onUpdate: () => { el.textContent = "" + Math.round(o.v).toLocaleString("en-US"); } }, 0.45); })();
+    tl.fromTo("#lb-c2c", { scale: 0.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.9)" }, 2.9);
+    (function () { const el = document.querySelector("#lb-n2"); const o = { v: 0 };
+      tl.fromTo(o, { v: 0 }, { v: 30, duration: 0.7, ease: "power2.out", onUpdate: () => { el.textContent = "" + Math.round(o.v).toLocaleString("en-US"); } }, 2.9); })();
+    tl.to("#lb-tab", { scale: 1.6, y: -200, opacity: 0, duration: 0.35, ease: "power3.in" }, 5.65);
+    tl.to("#lb-c1c, #lb-c2c", { opacity: 0, filter: "blur(8px)", scale: 0.95, duration: 0.2, ease: "power2.in" }, 5.7);
+    window.__timelines["library"] = tl;
+  </script>
+</template>

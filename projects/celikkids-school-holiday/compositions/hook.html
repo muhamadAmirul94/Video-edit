@@ -1,0 +1,56 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2B1660; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; text-align: center; }
+    .w { display: inline-block; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .gloss { position: relative; overflow: hidden; }
+    .gloss::after { content: ""; position: absolute; left: 8%; right: 8%; top: 6%; height: 38%; border-radius: 999px;
+                    background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,0)); }
+    .g-gold { background: linear-gradient(180deg, #FFE27A, #FFC83D 60%, #F2A900); color: #2B1660; box-shadow: 0 8px 0 #C77F00, 0 16px 34px rgba(43,22,96,.28); }
+    .g-sky { background: linear-gradient(180deg, #4CB8F5, #1E8FD8 60%, #1673B5); color: #fff; text-shadow: 0 2px 0 rgba(10,40,90,.35); box-shadow: 0 8px 0 #1E78B5, 0 16px 34px rgba(43,22,96,.28); }
+    .g-lav { background: linear-gradient(180deg, #9C7DFF, #7A52EE 55%, #5E33D6); color: #fff; text-shadow: 0 2px 0 rgba(30,10,80,.35); box-shadow: 0 8px 0 #6040C8, 0 16px 34px rgba(43,22,96,.28); }
+    .g-mint { background: linear-gradient(180deg, #A6F3D6, #5EE0B0 60%, #22B985); color: #2B1660; box-shadow: 0 8px 0 #12906A, 0 16px 34px rgba(43,22,96,.28); }
+    .g-pink { background: linear-gradient(180deg, #FF6FAE, #E83E8C 60%, #C42A72); color: #fff; text-shadow: 0 2px 0 rgba(90,10,50,.35); box-shadow: 0 8px 0 #B82C6C, 0 16px 34px rgba(43,22,96,.28); }
+    .t3d { font-weight: 900; color: #fff; -webkit-text-stroke: 12px #2B1660; paint-order: stroke fill;
+            text-shadow: 0 4px 0 #2B1660, 0 8px 0 #2B1660, 0 12px 0 #2B1660, 0 18px 24px rgba(43,22,96,.45); }
+    .t3d.gold { color: #FFC83D; }
+    .device { position: absolute; background: #1A1233; box-shadow: 0 0 0 4px #3A2D66, 0 40px 90px rgba(30,10,70,.45), 0 0 70px rgba(255,200,61,.25); }
+    .device .screen { position: absolute; overflow: hidden; background: #fff; }
+    .device .screen video { position: absolute; }
+    .device .cam { position: absolute; background: #0B0716; border-radius: 99px; }
+
+    #hk-scr { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(94,200,255,.15) 0%, rgba(183,156,255,.55) 40%, rgba(255,126,182,.55) 70%, rgba(255,200,61,.3) 100%); }
+    .l1 { top: 650px; font-size: 118px; line-height: 1; }
+    .l2 { top: 790px; font-size: 118px; line-height: 1; }
+    #hk-q { top: 960px; }
+    #hk-q .pill { font-size: 54px; padding: 18px 44px; }
+    .sp { position: absolute; }
+
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920" data-duration="4">
+    <div id="hk-s" class="clip " data-start="0" data-duration="4" data-track-index="0" style="inset:0" data-layout-ignore><div id="hk-scr"></div></div>
+    <div id="hk-a" class="clip row l1" data-start="0" data-duration="3.82" data-track-index="0" style="" ><div class="t3d" id="hk-l1"><span class="w" id="ha0">CUTI</span> <span class="w" id="ha1">SEKOLAH</span></div></div>
+    <div id="hk-b" class="clip row l2" data-start="0" data-duration="3.82" data-track-index="0" style="" ><div class="t3d gold" id="hk-l2"><span class="w" id="hb0">DAH</span> <span class="w" id="hb1">BERMULA!</span></div></div>
+    <div id="hk-q" class="clip row" data-start="1.55" data-duration="2.27" data-track-index="0" style="" ><div class="pill g-pink gloss" id="hk-qc">Anak dah ada aktiviti?</div></div>
+    <div id="hk-st0" class="clip sp" data-start="0" data-duration="4" data-track-index="0" style="left:90px;top:560px;width:110px;height:110px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg0)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></div>
+    <div id="hk-st1" class="clip sp" data-start="0" data-duration="4" data-track-index="0" style="left:880px;top:600px;width:90px;height:90px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg1)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></div>
+    <div id="hk-st2" class="clip sp" data-start="0" data-duration="4" data-track-index="0" style="left:150px;top:1100px;width:80px;height:80px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg2)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></div>
+    <div id="hk-st3" class="clip sp" data-start="0" data-duration="4" data-track-index="0" style="left:860px;top:1120px;width:100px;height:100px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg3)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ha0", { y: 0, scale: 1 }, { keyframes: [{ y: -24, scale: 1.1, duration: 0.14, ease: "power2.out" }, { y: 0, scale: 1, duration: 0.26, ease: "back.out(3)" }], immediateRender: false }, 0.10);
+    tl.fromTo("#ha1", { y: 0, scale: 1 }, { keyframes: [{ y: -24, scale: 1.1, duration: 0.14, ease: "power2.out" }, { y: 0, scale: 1, duration: 0.26, ease: "back.out(3)" }], immediateRender: false }, 0.22);
+    tl.fromTo("#hb0", { y: 0, scale: 1 }, { keyframes: [{ y: -24, scale: 1.1, duration: 0.14, ease: "power2.out" }, { y: 0, scale: 1, duration: 0.26, ease: "back.out(3)" }], immediateRender: false }, 0.40);
+    tl.fromTo("#hb1", { y: 0, scale: 1 }, { keyframes: [{ y: -24, scale: 1.1, duration: 0.14, ease: "power2.out" }, { y: 0, scale: 1, duration: 0.26, ease: "back.out(3)" }], immediateRender: false }, 0.52);
+    tl.fromTo("#hk-qc", { scale: 0.3, opacity: 0, rotation: -8 }, { scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2.2)" }, 1.55);
+    tl.fromTo("#hk-st0", { scale: 0.7, rotation: -20 }, { scale: 1.08, rotation: 12, duration: 3.8, ease: "sine.inOut" }, 0);
+    tl.fromTo("#hk-st1", { scale: 0.7, rotation: -20 }, { scale: 1.08, rotation: 12, duration: 3.8, ease: "sine.inOut" }, 0);
+    tl.fromTo("#hk-st2", { scale: 0.7, rotation: -20 }, { scale: 1.08, rotation: 12, duration: 3.8, ease: "sine.inOut" }, 0);
+    tl.fromTo("#hk-st3", { scale: 0.7, rotation: -20 }, { scale: 1.08, rotation: 12, duration: 3.8, ease: "sine.inOut" }, 0);
+    tl.to("#hk-l1, #hk-l2, #hk-qc", { opacity: 0, filter: "blur(8px)", scale: 0.95, duration: 0.16, ease: "power2.in" }, 3.82);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

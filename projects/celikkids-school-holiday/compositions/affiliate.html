@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2B1660; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; text-align: center; }
+    .w { display: inline-block; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .gloss { position: relative; overflow: hidden; }
+    .gloss::after { content: ""; position: absolute; left: 8%; right: 8%; top: 6%; height: 38%; border-radius: 999px;
+                    background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,0)); }
+    .g-gold { background: linear-gradient(180deg, #FFE27A, #FFC83D 60%, #F2A900); color: #2B1660; box-shadow: 0 8px 0 #C77F00, 0 16px 34px rgba(43,22,96,.28); }
+    .g-sky { background: linear-gradient(180deg, #4CB8F5, #1E8FD8 60%, #1673B5); color: #fff; text-shadow: 0 2px 0 rgba(10,40,90,.35); box-shadow: 0 8px 0 #1E78B5, 0 16px 34px rgba(43,22,96,.28); }
+    .g-lav { background: linear-gradient(180deg, #9C7DFF, #7A52EE 55%, #5E33D6); color: #fff; text-shadow: 0 2px 0 rgba(30,10,80,.35); box-shadow: 0 8px 0 #6040C8, 0 16px 34px rgba(43,22,96,.28); }
+    .g-mint { background: linear-gradient(180deg, #A6F3D6, #5EE0B0 60%, #22B985); color: #2B1660; box-shadow: 0 8px 0 #12906A, 0 16px 34px rgba(43,22,96,.28); }
+    .g-pink { background: linear-gradient(180deg, #FF6FAE, #E83E8C 60%, #C42A72); color: #fff; text-shadow: 0 2px 0 rgba(90,10,50,.35); box-shadow: 0 8px 0 #B82C6C, 0 16px 34px rgba(43,22,96,.28); }
+    .t3d { font-weight: 900; color: #fff; -webkit-text-stroke: 12px #2B1660; paint-order: stroke fill;
+            text-shadow: 0 4px 0 #2B1660, 0 8px 0 #2B1660, 0 12px 0 #2B1660, 0 18px 24px rgba(43,22,96,.45); }
+    .t3d.gold { color: #FFC83D; }
+    .device { position: absolute; background: #1A1233; box-shadow: 0 0 0 4px #3A2D66, 0 40px 90px rgba(30,10,70,.45), 0 0 70px rgba(255,200,61,.25); }
+    .device .screen { position: absolute; overflow: hidden; background: #fff; }
+    .device .screen video { position: absolute; }
+    .device .cam { position: absolute; background: #0B0716; border-radius: 99px; }
+
+    #af-bg { position: absolute; inset: 0; background: radial-gradient(circle at 70% 40%, #FFF3C4 0%, #FFE0F0 40%, #D9CCFF 100%); }
+    .big { position: absolute; left: 0; width: 1080px; text-align: center; line-height: 1.02; }
+    #af-l1 { top: 300px; font-size: 86px; }
+    #af-l2 { top: 410px; font-size: 66px; }
+    #af-p { top: 600px; }
+    #af-p .pill { font-size: 46px; padding: 16px 40px; }
+    #af-n { top: 705px; }
+    #af-n div { font-size: 36px; font-weight: 900; color: #2B1660; background: #fff; padding: 12px 30px; border-radius: 999px;
+                 box-shadow: 0 8px 0 rgba(43,22,96,.12), 0 14px 30px rgba(43,22,96,.18); }
+
+  </style>
+  <div id="root" data-composition-id="affiliate" data-width="1080" data-height="1920" data-duration="6">
+    <div id="af-b" class="clip " data-start="0" data-duration="6" data-track-index="0" style="inset:0" data-layout-ignore><div id="af-bg"></div></div>
+    <div id="af-dev" style="position:absolute;inset:0" data-layout-allow-overflow><div class="device" id="af-ph" style="left:90px;top:760px;width:330px;height:650px;border-radius:60px"><div class="screen" style="left:15px;top:15px;width:300px;height:620px;border-radius:46px"><video id="af-v" class="clip" src="assets/footage/game.mp4" muted playsinline data-start="0" data-duration="6" data-media-start="269.4" data-track-index="1" style="left:-128.5px;top:-57.3px;width:586.9px;height:844.6px"></video></div><div class="cam" style="left:115.0px;top:27px;width:100px;height:28px"></div></div></div>
+    <div id="af-a" class="clip big" style="top:300px;font-size:86px" id-x="" data-start="0.25" data-duration="5.75" data-track-index="0" style="" ><div class="t3d" id="af-l1c"><span class="w" id="aa0">ANAK</span> <span class="w" id="aa1">BELAJAR</span></div></div>
+    <div id="af-bb" class="clip big" data-start="1.25" data-duration="4.75" data-track-index="0" style="top:410px;font-size:66px" ><div class="t3d gold" id="af-l2c"><span class="w" id="ab0">MAK</span> <span class="w" id="ab1">AYAH</span> <span class="w" id="ab2">BOLEH</span> <span class="w" id="ab3">JANA</span> <span class="w" id="ab4">KOMISEN</span></div></div>
+    <div id="af-p" class="clip row" data-start="2.85" data-duration="3.15" data-track-index="0" style="" ><div class="pill g-mint gloss" id="af-pc">Program Affiliate Percuma</div></div>
+    <div id="af-n" class="clip row" data-start="4" data-duration="2" data-track-index="0" style="" ><div id="af-nc">Komisen daripada jualan yang layak</div></div>
+    <div id="af-c0" class="clip " data-start="1.1" data-duration="4.9" data-track-index="0" style="left:560px;top:860px;width:150px;height:150px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><radialGradient id="cg0" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFF6C2"/><stop offset=".55" stop-color="#FFC83D"/><stop offset="1" stop-color="#D98A00"/></radialGradient></defs><circle cx="50" cy="50" r="44" fill="url(#cg0)" stroke="#fff" stroke-width="5"/><circle cx="50" cy="50" r="31" fill="none" stroke="#F2A900" stroke-width="4"/><text x="50" y="62" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="34" fill="#9A5B00">RM</text></svg></div>    <div id="af-c1" class="clip " data-start="1.22" data-duration="4.78" data-track-index="0" style="left:760px;top:930px;width:120px;height:120px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><radialGradient id="cg1" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFF6C2"/><stop offset=".55" stop-color="#FFC83D"/><stop offset="1" stop-color="#D98A00"/></radialGradient></defs><circle cx="50" cy="50" r="44" fill="url(#cg1)" stroke="#fff" stroke-width="5"/><circle cx="50" cy="50" r="31" fill="none" stroke="#F2A900" stroke-width="4"/><text x="50" y="62" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="34" fill="#9A5B00">RM</text></svg></div>    <div id="af-c2" class="clip " data-start="1.34" data-duration="4.66" data-track-index="0" style="left:640px;top:1010px;width:100px;height:100px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><radialGradient id="cg2" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFF6C2"/><stop offset=".55" stop-color="#FFC83D"/><stop offset="1" stop-color="#D98A00"/></radialGradient></defs><circle cx="50" cy="50" r="44" fill="url(#cg2)" stroke="#fff" stroke-width="5"/><circle cx="50" cy="50" r="31" fill="none" stroke="#F2A900" stroke-width="4"/><text x="50" y="62" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="34" fill="#9A5B00">RM</text></svg></div>    <div id="af-c3" class="clip " data-start="1.46" data-duration="4.54" data-track-index="0" style="left:860px;top:830px;width:90px;height:90px" data-layout-ignore><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><radialGradient id="cg3" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFF6C2"/><stop offset=".55" stop-color="#FFC83D"/><stop offset="1" stop-color="#D98A00"/></radialGradient></defs><circle cx="50" cy="50" r="44" fill="url(#cg3)" stroke="#fff" stroke-width="5"/><circle cx="50" cy="50" r="31" fill="none" stroke="#F2A900" stroke-width="4"/><text x="50" y="62" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="34" fill="#9A5B00">RM</text></svg></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#af-ph", { y: 700, rotation: 10 }, { y: 0, rotation: 5, duration: 0.7, ease: "power3.out" }, 0.1);
+    tl.fromTo("#aa0", { y: 46, opacity: 0, rotation: -6, scale: 0.8 }, { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.42, ease: "back.out(2.2)" }, 0.25);
+    tl.fromTo("#aa1", { y: 46, opacity: 0, rotation: -6, scale: 0.8 }, { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.42, ease: "back.out(2.2)" }, 0.37);
+    tl.fromTo("#ab0", { y: 46, opacity: 0, rotation: -6, scale: 0.8 }, { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.42, ease: "back.out(2.2)" }, 1.25);
+    tl.fromTo("#ab1", { y: 46, opacity: 0, rotation: -6, scale: 0.8 }, { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.42, ease: "back.out(2.2)" }, 1.34);
+    tl.fromTo("#ab2", { y: 46, opacity: 0, rotation: -6, scale: 0.8 }, { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.42, ease: "back.out(2.2)" }, 1.43);
+    tl.fromTo("#ab3", { y: 46, opacity: 0, rotation: -6, scale: 0.8 }, { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.42, ease: "back.out(2.2)" }, 1.52);
+    tl.fromTo("#ab4", { y: 46, opacity: 0, rotation: -6, scale: 0.8 }, { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.42, ease: "back.out(2.2)" }, 1.61);
+    tl.fromTo("#af-pc", { scale: 0.3, opacity: 0, rotation: -6 }, { scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2.2)" }, 2.85);
+    tl.fromTo("#af-nc", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 4.0);
+    tl.fromTo("#af-c0", { y: -260, rotation: -40, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.55, ease: "bounce.out" }, 1.1);
+    tl.fromTo("#af-c1", { y: -260, rotation: -40, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.55, ease: "bounce.out" }, 1.22);
+    tl.fromTo("#af-c2", { y: -260, rotation: -40, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.55, ease: "bounce.out" }, 1.34);
+    tl.fromTo("#af-c3", { y: -260, rotation: -40, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.55, ease: "bounce.out" }, 1.46);
+    tl.to("#af-l1c, #af-l2c, #af-pc, #af-nc", { opacity: 0, filter: "blur(8px)", scale: 0.95, duration: 0.18, ease: "power2.in" }, 5.78);
+    window.__timelines["affiliate"] = tl;
+  </script>
+</template>

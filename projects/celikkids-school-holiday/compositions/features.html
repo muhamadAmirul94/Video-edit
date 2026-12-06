@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: 'Nunito', sans-serif; color: #2B1660; }
+    .clip { position: absolute; }
+    .row { position: absolute; left: 0; width: 1080px; display: flex; justify-content: center; text-align: center; }
+    .w { display: inline-block; }
+    .pill { border-radius: 999px; font-weight: 900; white-space: nowrap; }
+    .gloss { position: relative; overflow: hidden; }
+    .gloss::after { content: ""; position: absolute; left: 8%; right: 8%; top: 6%; height: 38%; border-radius: 999px;
+                    background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,0)); }
+    .g-gold { background: linear-gradient(180deg, #FFE27A, #FFC83D 60%, #F2A900); color: #2B1660; box-shadow: 0 8px 0 #C77F00, 0 16px 34px rgba(43,22,96,.28); }
+    .g-sky { background: linear-gradient(180deg, #4CB8F5, #1E8FD8 60%, #1673B5); color: #fff; text-shadow: 0 2px 0 rgba(10,40,90,.35); box-shadow: 0 8px 0 #1E78B5, 0 16px 34px rgba(43,22,96,.28); }
+    .g-lav { background: linear-gradient(180deg, #9C7DFF, #7A52EE 55%, #5E33D6); color: #fff; text-shadow: 0 2px 0 rgba(30,10,80,.35); box-shadow: 0 8px 0 #6040C8, 0 16px 34px rgba(43,22,96,.28); }
+    .g-mint { background: linear-gradient(180deg, #A6F3D6, #5EE0B0 60%, #22B985); color: #2B1660; box-shadow: 0 8px 0 #12906A, 0 16px 34px rgba(43,22,96,.28); }
+    .g-pink { background: linear-gradient(180deg, #FF6FAE, #E83E8C 60%, #C42A72); color: #fff; text-shadow: 0 2px 0 rgba(90,10,50,.35); box-shadow: 0 8px 0 #B82C6C, 0 16px 34px rgba(43,22,96,.28); }
+    .t3d { font-weight: 900; color: #fff; -webkit-text-stroke: 12px #2B1660; paint-order: stroke fill;
+            text-shadow: 0 4px 0 #2B1660, 0 8px 0 #2B1660, 0 12px 0 #2B1660, 0 18px 24px rgba(43,22,96,.45); }
+    .t3d.gold { color: #FFC83D; }
+    .device { position: absolute; background: #1A1233; box-shadow: 0 0 0 4px #3A2D66, 0 40px 90px rgba(30,10,70,.45), 0 0 70px rgba(255,200,61,.25); }
+    .device .screen { position: absolute; overflow: hidden; background: #fff; }
+    .device .screen video { position: absolute; }
+    .device .cam { position: absolute; background: #0B0716; border-radius: 99px; }
+
+    #fe-bg { position: absolute; inset: 0; background: linear-gradient(160deg, #C8E9FF 0%, #E4DAFF 45%, #FFE0F0 80%, #FFF3C4 100%); }
+    .feat { display: flex; align-items: center; gap: 16px; font-size: 42px; font-weight: 900; line-height: 1.1; padding: 18px 30px 18px 18px; border-radius: 30px; }
+    .feat .ic { width: 54px; height: 54px; flex: none; }
+
+  </style>
+  <div id="root" data-composition-id="features" data-width="1080" data-height="1920" data-duration="7">
+    <div id="fe-b" class="clip " data-start="0" data-duration="7" data-track-index="0" style="inset:0" data-layout-ignore><div id="fe-bg"></div></div>
+    <div id="fe-dev" style="position:absolute;inset:0" data-layout-allow-overflow><div class="device" id="fe-ph" style="left:70px;top:330px;width:420px;height:830px;border-radius:60px"><div class="screen" style="left:15px;top:15px;width:390px;height:800px;border-radius:46px"><video id="fe-v" class="clip" src="assets/footage/game.mp4" muted playsinline data-start="0" data-duration="7" data-media-start="152" data-track-index="1" style="left:-150.3px;top:-67.4px;width:690.5px;height:993.7px"></video></div><div class="cam" style="left:160.0px;top:27px;width:100px;height:28px"></div></div></div>
+    <div id="fe-f0" class="clip " data-start="0.7" data-duration="6.3" data-track-index="0" style="left:490px;top:380px;width:560px" ><div class="feat g-lav gloss g-sky" id="fe-f0c"><span class="ic"><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg20" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg20)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></span><span>Bahasa Melayu & English</span></div></div>
+    <div id="fe-f1" class="clip " data-start="2.2" data-duration="4.8" data-track-index="0" style="left:490px;top:555px;width:560px" ><div class="feat g-lav gloss g-gold" id="fe-f1c"><span class="ic"><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg21" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg21)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></span><span>1,000+ Lembaran Kerja</span></div></div>
+    <div id="fe-f2" class="clip " data-start="3.7" data-duration="3.3" data-track-index="0" style="left:490px;top:730px;width:560px" ><div class="feat g-lav gloss g-pink" id="fe-f2c"><span class="ic"><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg22" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg22)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></span><span>Lagu & Video Pendidikan</span></div></div>
+    <div id="fe-f3" class="clip " data-start="5.2" data-duration="1.8" data-track-index="0" style="left:490px;top:905px;width:560px" ><div class="feat g-lav gloss g-mint" id="fe-f3c"><span class="ic"><svg viewBox="0 0 100 100" width="100%" height="100%"><defs><linearGradient id="sg23" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3A8"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#F09A00"/></linearGradient></defs><path d="M50 4 L62 36 L96 37 L69 58 L79 92 L50 72 L21 92 L31 58 L4 37 L38 36Z" fill="url(#sg23)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><ellipse cx="42" cy="36" rx="9" ry="5" fill="rgba(255,255,255,.7)"/></svg></span><span>Buku Cerita</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#fe-ph", { x: -600, rotation: -14 }, { x: 0, rotation: -4, duration: 0.65, ease: "power3.out" }, 0);
+    tl.fromTo("#fe-f0c", { x: 420, opacity: 0, rotation: 6 }, { x: 0, opacity: 1, rotation: 0, duration: 0.5, ease: "back.out(1.7)" }, 0.7);
+    tl.fromTo("#fe-f1c", { x: 420, opacity: 0, rotation: 6 }, { x: 0, opacity: 1, rotation: 0, duration: 0.5, ease: "back.out(1.7)" }, 2.2);
+    tl.fromTo("#fe-f2c", { x: 420, opacity: 0, rotation: 6 }, { x: 0, opacity: 1, rotation: 0, duration: 0.5, ease: "back.out(1.7)" }, 3.7);
+    tl.fromTo("#fe-f3c", { x: 420, opacity: 0, rotation: 6 }, { x: 0, opacity: 1, rotation: 0, duration: 0.5, ease: "back.out(1.7)" }, 5.2);
+    tl.to("#fe-ph", { x: -700, rotation: -16, duration: 0.35, ease: "power3.in" }, 6.65);
+    tl.to("#fe-f0c, #fe-f1c, #fe-f2c, #fe-f3c", { opacity: 0, filter: "blur(8px)", scale: 0.95, duration: 0.2, ease: "power2.in" }, 6.7);
+    window.__timelines["features"] = tl;
+  </script>
+</template>
